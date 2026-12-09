@@ -895,6 +895,64 @@ wishes.forEach((wish, index) => {
 
 });
 
+/* =================================
+   YOUTUBE VINYL PLAYER
+================================= */
+
+let musicPlayer;
+
+function onYouTubeIframeAPIReady() {
+
+  musicPlayer = new YT.Player("youtubePlayer", {
+
+    width: "200",
+    height: "200",
+
+    videoId: "FGQPJiWq8PA",
+
+    playerVars: {
+      autoplay: 0,
+      controls: 1,
+      playsinline: 1,
+      rel: 0
+    },
+
+    events: {
+      onStateChange: function(event) {
+
+        const vinyl = document.getElementById("vinyl");
+
+        if (event.data === YT.PlayerState.PLAYING) {
+          vinyl.classList.add("playing");
+        } else {
+          vinyl.classList.remove("playing");
+        }
+
+      }
+    }
+
+  });
+
+}
+
+document.getElementById("playMusic")
+  .addEventListener("click", function() {
+
+    if (musicPlayer && musicPlayer.playVideo) {
+      musicPlayer.playVideo();
+    }
+
+  });
+
+document.getElementById("pauseMusic")
+  .addEventListener("click", function() {
+
+    if (musicPlayer && musicPlayer.pauseVideo) {
+      musicPlayer.pauseVideo();
+    }
+
+  });
+
 
 </script>
 
