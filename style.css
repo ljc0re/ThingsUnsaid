@@ -1203,14 +1203,11 @@ h2 {
 
 .road-line {
     position: absolute;
-
-    top: 70%;
+    top: 50%;
     left: 0;
-
+    transform: translateY(-50%);
     width: 100%;
-
     border-top: 3px dashed var(--cream);
-
     opacity: 0.8;
 }
 
