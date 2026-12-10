@@ -1,769 +1,426 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Thai:wght@400;500;600&display=swap');
+/* =====================================
+   VINTAGE KAWAII STRAWBERRY GARDEN
+   Paste at the bottom of style.css
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&family=Playfair+Display:wght@500;700;900&display=swap');
 
 :root {
-    --cream: #fff8e9;
-    --red: #c94b50;
-    --dark-red: #a83c42;
-    --pink: #f4b9bc;
-    --green: #80966b;
-    --dark-green: #536b45;
-    --light-green: #e7eddb;
-    --brown: #654c40;
-    --white: #fffdf7;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
+    --cream: #fff4d9;
+    --red: #d98b9c;
+    --dark-red: #b97586;
+    --pink: #f5d1d5;
+    --green: #a5b58b;
+    --dark-green: #796052;
+    --light-green: #e9dcc8;
+    --brown: #796052;
+    --white: #fff9ec;
 }
 
 body {
-    margin: 0;
-    color: var(--brown);
-    font-family: 'DM Sans', 'Noto Sans Thai', sans-serif;
-    background-color: var(--cream);
+    font-family: 'Nunito', sans-serif;
+    background-color: #fff5e5;
     background-image:
         linear-gradient(
             90deg,
-            rgba(201, 75, 80, 0.065) 50%,
+            #e9a0ad45 50%,
             transparent 50%
         ),
         linear-gradient(
-            rgba(201, 75, 80, 0.065) 50%,
+            #e9a0ad45 50%,
             transparent 50%
         );
-    background-size: 30px 30px;
+    background-size: 32px 32px;
+    color: var(--brown);
 }
 
-button,
-input {
-    font: inherit;
-}
-
-button {
-    cursor: pointer;
-}
-
-button:focus-visible,
-input:focus-visible {
-    outline: 3px solid var(--green);
-    outline-offset: 4px;
-}
-
-.hidden,
-[hidden] {
-    display: none !important;
-}
-
-h1,
-h2,
-p {
-    margin-top: 0;
-}
-
-h1,
-h2 {
-    font-family: 'Playfair Display', serif;
-}
-
-.mini-label {
-    font-size: 10px;
-    letter-spacing: 3px;
-    font-weight: 700;
-    color: var(--dark-green);
-}
-
-.decorative-line {
-    color: var(--red);
-    font-size: 13px;
-    letter-spacing: 3px;
-    margin: 22px 0;
-}
-
-.main-button {
-    border: 0;
-    background: var(--red);
-    color: white;
-    padding: 15px 26px;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: 600;
-    box-shadow: 0 4px 0 var(--dark-red);
-    transition: 0.2s ease;
-}
-
-.main-button:hover {
-    background: var(--dark-red);
-    transform: translateY(-2px);
-}
-
-.main-button:active {
-    transform: translateY(3px);
-    box-shadow: none;
-}
-
-
-/* PASSWORD SCREEN */
-
-.login-screen {
-    min-height: 100svh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 30px 20px;
-}
+/* PASSWORD ENTRANCE */
 
 .login-card {
-    width: 100%;
-    max-width: 450px;
+    position: relative;
+    max-width: 400px;
+    padding: 65px 25px 30px;
+    border: 2px dashed var(--brown);
+    outline: 7px solid #ffffff80;
+    border-radius: 20px;
     background: var(--white);
-    text-align: center;
-    padding: 45px 32px 30px;
-    border: 2px solid var(--red);
-    outline: 6px solid var(--cream);
-    border-radius: 140px 140px 18px 18px;
-    box-shadow: 0 12px 50px #654c4020;
-    animation: appear 0.8s ease;
+    box-shadow: 4px 5px 0 #79605225;
 }
 
-.login-strawberry {
-    font-size: 68px;
-    margin: 20px 0 5px;
-    animation: float 3s ease-in-out infinite;
+/* STRIPED SHOP AWNING */
+
+.login-card::before,
+.garden-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+
+    background:
+        repeating-linear-gradient(
+            90deg,
+            #df92a3 0px,
+            #df92a3 23px,
+            #fff4d9 23px,
+            #fff4d9 46px
+        );
+
+    border-bottom: 2px solid var(--brown);
+    border-radius: 16px 16px 12px 12px;
+
+    box-shadow: 0 4px 0 #79605220;
 }
 
 .login-card h1 {
-    font-size: 55px;
+    font-family: 'Pacifico', cursive;
+    font-size: 45px;
     color: var(--red);
-    margin-bottom: 0;
-    font-style: italic;
+    text-shadow: 2px 2px 0 var(--cream);
 }
 
 .login-card h2 {
-    font-size: 30px;
-    color: var(--dark-green);
-    font-weight: 500;
-    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--brown);
 }
 
-.login-card > p {
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-#loginForm {
-    margin-top: 28px;
-}
-
-#loginForm label {
-    display: block;
-    font-size: 12px;
-    margin-bottom: 10px;
-    font-weight: 600;
+.login-strawberry {
+    font-size: 60px;
 }
 
 #password {
-    width: 100%;
-    padding: 15px;
-    background: var(--cream);
-    border: 1px dashed var(--red);
-    border-radius: 7px;
-    text-align: center;
-    color: var(--brown);
-    font-size: 15px;
-}
-
-.password-hint {
-    font-size: 11px;
-    line-height: 1.7;
-    color: var(--dark-green);
-    margin: 12px 0 20px;
-}
-
-#loginForm .main-button {
-    width: 100%;
-}
-
-.error-message {
-    color: var(--dark-red);
-    font-size: 12px;
-    min-height: 20px;
-    margin: 14px 0 0;
-}
-
-.login-footer {
-    font-size: 9px;
-    letter-spacing: 2px;
-    margin-top: 20px;
-    color: var(--green);
-}
-
-
-/* MAIN GARDEN */
-
-.garden {
-    max-width: 1200px;
-    margin: auto;
-    padding: 45px 25px 0;
-    animation: appear 0.8s ease;
-}
-
-.garden-header {
-    text-align: center;
-    padding: 50px 15px 25px;
-}
-
-.header-decoration {
-    font-size: 25px;
-    margin: 20px 0 10px;
-    color: var(--green);
-}
-
-.garden-header h1 {
-    font-size: clamp(65px, 10vw, 110px);
-    font-style: italic;
-    font-weight: 600;
-    color: var(--red);
-    line-height: 1.1;
-    margin: 0;
-}
-
-.garden-header h2 {
-    font-size: clamp(30px, 6vw, 60px);
-    color: var(--dark-green);
-    font-weight: 500;
-    margin: 5px 0 15px;
-}
-
-.subtitle {
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    font-size: 17px;
-}
-
-.garden-instruction {
-    font-size: 14px;
-    line-height: 1.9;
-}
-
-
-/* MUSIC PLAYER */
-
-.music-button {
-    position: fixed;
-    top: 18px;
-    right: 18px;
-    z-index: 20;
-    background: var(--white);
-    color: var(--dark-green);
-    border: 1px solid var(--green);
-    border-radius: 30px;
-    padding: 10px 17px;
-    font-size: 12px;
-    box-shadow: 0 3px 12px #654c4015;
-}
-
-.music-button:hover {
-    background: var(--light-green);
-}
-
-
-/* HARVEST PROGRESS */
-
-.harvest-counter {
-    max-width: 480px;
-    margin: 0 auto 55px;
-    padding: 22px 25px;
-    background: var(--white);
-    border: 1px dashed var(--green);
+    background: #fffdf7;
+    border: 2px dashed #b9a18a;
     border-radius: 12px;
 }
 
+.main-button {
+    background: #e9a0ad;
+    color: #fffdf7;
+    border: 2px dashed var(--brown);
+    border-radius: 30px;
+    box-shadow: 0 3px 0 #b9a18a;
+    font-weight: 800;
+}
+
+.main-button:hover {
+    background: #d98b9c;
+}
+
+/* MAIN WEBSITE FRAME */
+
+.garden {
+    position: relative;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 22px 20px 0;
+    background: #fff4d950;
+    border: 2px dashed var(--brown);
+    border-radius: 25px;
+    outline: 7px solid #ffffff60;
+}
+
+/* HEADER / SHOP FRONT */
+
+.garden-header {
+    position: relative;
+    background: var(--white);
+    border: 2px solid var(--brown);
+    border-radius: 18px;
+    padding: 65px 15px 25px;
+    box-shadow: 0 4px 0 #79605225;
+    margin-bottom: 18px;
+}
+
+.garden-header h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(48px, 9vw, 75px);
+    color: #d98b9c;
+    font-weight: 400;
+    text-shadow:
+        2px 2px 0 #fff4d9,
+        3px 3px 0 #b9a18a;
+}
+
+.garden-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 5vw, 40px);
+    font-weight: 900;
+    color: var(--brown);
+}
+
+.mini-label {
+    color: #a58b78;
+    letter-spacing: 2px;
+    font-size: 9px;
+    font-weight: 900;
+}
+
+.subtitle {
+    color: #b97586;
+}
+
+.decorative-line {
+    color: #d98b9c;
+}
+
+/* MUSIC BUTTON */
+
+.music-button {
+    position: sticky;
+    display: block;
+    margin: 0 0 12px auto;
+    top: 10px;
+    right: auto;
+    border: 2px dashed var(--brown);
+    background: var(--white);
+    color: var(--brown);
+    font-weight: 800;
+    border-radius: 25px;
+}
+
+/* HARVEST COUNTER */
+
+.harvest-counter {
+    max-width: 100%;
+    padding: 18px;
+    margin-bottom: 38px;
+    background: var(--white);
+    border: 2px solid var(--brown);
+    border-radius: 10px;
+    box-shadow: 0 3px 0 #79605220;
+}
+
 .counter-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--dark-green);
-    letter-spacing: 1px;
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: 900;
 }
 
 .progress-track {
-    height: 12px;
-    background: var(--light-green);
-    border-radius: 30px;
-    overflow: hidden;
-    margin-top: 14px;
+    background: #eed8c6;
+    border: 1px solid #b9a18a;
+    height: 14px;
 }
 
 #progressFill {
-    width: 0%;
-    height: 100%;
-    background: var(--red);
-    border-radius: 30px;
-    transition: width 0.5s ease;
+    background: repeating-linear-gradient(
+        45deg,
+        #df92a3 0px,
+        #df92a3 8px,
+        #f5d1d5 8px,
+        #f5d1d5 16px
+    );
 }
-
-#progressText {
-    font-size: 11px;
-    text-align: center;
-    margin: 12px 0 0;
-}
-
 
 /* STRAWBERRY PATCH */
 
 .garden-section {
-    position: relative;
-    background: #f2f3e5;
-    border: 2px solid var(--green);
-    border-radius: 20px;
-    padding: 45px 30px 35px;
-    box-shadow: 0 5px 0 #80966b30;
+    background: var(--white);
+    border: 2px solid var(--brown);
+    border-radius: 12px;
+    padding: 40px 18px 25px;
+    box-shadow: 0 4px 0 #79605220;
 }
 
 .garden-sign {
-    position: absolute;
-    top: -20px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: var(--dark-green);
-    color: var(--cream);
-    padding: 13px 22px;
-    border: 3px solid var(--cream);
-    border-radius: 7px;
-    font-size: 11px;
-    letter-spacing: 2px;
-    white-space: nowrap;
-    font-weight: 700;
+    background: #e9a0ad;
+    color: #fffdf7;
+    border: 2px dashed var(--brown);
+    border-radius: 30px;
+    padding: 10px 18px;
+    font-size: 10px;
+    letter-spacing: 1px;
 }
 
 .strawberry-grid {
-    display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 30px 18px;
-}
-
-.strawberry {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-width: 0;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: var(--brown);
-    transition: transform 0.3s ease;
-    -webkit-tap-highlight-color: transparent;
-}
-
-.strawberry:hover {
-    transform: translateY(-7px) rotate(-4deg);
-}
-
-.strawberry:active {
-    transform: scale(0.92);
+    gap: 22px 10px;
 }
 
 .berry-graphic {
-    position: relative;
-    width: 100%;
-    max-width: 150px;
-    aspect-ratio: 1 / 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    max-width: 115px;
 }
 
 .berry-graphic img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    filter: drop-shadow(0 5px 3px #654c4020);
-    transition: 0.4s ease;
-}
-
-.berry-fallback {
-    font-size: clamp(45px, 9vw, 100px);
+    filter: drop-shadow(2px 3px 0 #79605220);
 }
 
 .berry-number {
-    font-family: 'Playfair Display', serif;
-    font-size: 16px;
-    font-weight: 600;
-    color: var(--dark-green);
-    margin-top: 6px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 12px;
+    color: var(--brown);
+    background: #f5d1d5;
+    border: 1px dashed #b9a18a;
+    border-radius: 20px;
+    padding: 3px 12px;
 }
 
 .berry-label {
-    font-size: 9px;
-    letter-spacing: 1px;
-    color: var(--brown);
-    margin-top: 4px;
-    text-transform: uppercase;
+    font-size: 8px;
+    font-weight: 700;
+    color: #b97586;
 }
 
-.harvest-mark {
-    display: none;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background: var(--white);
-    color: var(--dark-green);
-    border: 2px solid var(--green);
-    border-radius: 50%;
-    width: 35px;
-    height: 35px;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
+.strawberry:hover {
+    transform: translateY(-5px) rotate(-7deg);
 }
 
-.strawberry.harvested .berry-graphic img,
-.strawberry.harvested .berry-fallback {
+.strawberry.harvested .berry-graphic img {
     opacity: 0.3;
-    filter: saturate(0.5);
 }
-
-.strawberry.harvested .harvest-mark {
-    display: flex;
-}
-
-.strawberry.harvested .berry-label {
-    color: var(--green);
-}
-
 
 /* MESSAGE POPUP */
 
 .modal {
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #382d2566;
-    backdrop-filter: blur(5px);
-    padding: 25px;
-    overflow-y: auto;
+    background: #79605265;
+    backdrop-filter: blur(4px);
 }
 
 .message-card {
     position: relative;
+    border: 2px dashed var(--brown);
+    outline: 6px solid #f5d1d5;
+    border-radius: 20px;
     background: var(--white);
-    border: 2px solid var(--red);
-    outline: 5px solid var(--cream);
-    border-radius: 100px 100px 15px 15px;
-    width: 100%;
-    max-width: 440px;
-    max-height: 85svh;
-    overflow-y: auto;
-    text-align: center;
-    padding: 45px 30px 25px;
-    box-shadow: 0 15px 60px #00000025;
-    animation: popIn 0.35s ease;
+    padding: 45px 25px 25px;
 }
 
-.close-button {
+.message-card::before {
+    content: "";
     position: absolute;
-    top: 25px;
-    right: 25px;
-    border: 0;
-    background: transparent;
-    color: var(--red);
-    font-size: 27px;
-}
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 15px;
 
-.message-decoration {
-    font-size: 35px;
-    color: var(--green);
-    margin-bottom: 18px;
+    background: repeating-linear-gradient(
+        90deg,
+        #e9a0ad 0px,
+        #e9a0ad 15px,
+        #fff4d9 15px,
+        #fff4d9 30px
+    );
+
+    border-bottom: 1px dashed var(--brown);
 }
 
 .message-card h2 {
-    font-size: 28px;
-    font-weight: 500;
-    color: var(--red);
-    margin: 15px 0 0;
+    color: #b97586;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
 }
 
 #messageContent {
-    font-family: 'DM Sans', 'Noto Sans Thai', sans-serif;
-    font-size: 16px;
-    line-height: 1.9;
-    min-height: 100px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-    margin: 20px 0 30px;
+    background: #fff4d9;
+    border: 1px dashed #b9a18a;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 14px;
 }
 
-.message-footer {
-    font-size: 9px;
-    letter-spacing: 2px;
-    color: var(--green);
-    margin-top: 25px;
+.close-button {
+    color: var(--brown);
+    font-weight: 800;
 }
 
-
-/* COMPLETION */
+/* COMPLETION CARD */
 
 .completion {
-    text-align: center;
-    padding: 35px 20px;
+    border: 2px dashed var(--brown);
     background: var(--white);
-    border: 1px dashed var(--red);
     border-radius: 15px;
-    margin-top: 40px;
-    animation: appear 0.6s ease;
 }
 
-.completion-icon {
-    font-size: 50px;
-    margin-bottom: 15px;
+/* STRAWBERRY DELIVERY TRUCK */
+
+.truck-landscape {
+    border: 2px solid var(--brown);
+    border-radius: 10px;
+    margin-bottom: 20px;
 }
 
-.completion h2 {
-    font-size: 28px;
-    color: var(--red);
+.grass {
+    background: #c6cba9;
+    color: #fff4d9;
 }
 
-.completion p {
-    font-size: 14px;
-    line-height: 1.8;
+.road {
+    background: #d8c2aa;
+    border-color: #b9a18a;
+    height: 125px;
 }
 
+.truck {
+    width: 200px;
+    height: 100px;
+    animation: drive 18s linear infinite;
+}
+
+.bottom-grass {
+    background: #c6cba9;
+}
 
 /* FOOTER */
 
 .garden-footer {
-    text-align: center;
-    padding: 55px 15px 35px;
-}
-
-.garden-footer > div {
-    color: var(--green);
-    font-size: 22px;
+    padding: 30px 10px;
 }
 
 .garden-footer p {
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    color: var(--red);
-    font-size: 20px;
-    margin: 15px 0;
+    color: #b97586;
+    font-family: 'Pacifico', cursive;
+    font-size: 19px;
 }
 
-.garden-footer small {
-    font-size: 9px;
-    letter-spacing: 3px;
-    color: var(--dark-green);
-}
-
-
-/* MOVING TRUCK */
-
-.truck-landscape {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
-    border-radius: 15px 15px 0 0;
-}
-
-.grass {
-    height: 35px;
-    background: #a4b78c;
-    color: var(--cream);
-    font-size: 18px;
-    letter-spacing: 15px;
-    text-align: center;
-    white-space: nowrap;
-    overflow: hidden;
-}
-
-.road {
-    position: relative;
-    height: 125px;
-    background: #b6a28d;
-    overflow: hidden;
-    border-top: 5px solid #d6c5ac;
-    border-bottom: 5px solid #d6c5ac;
-}
-
-.road-line {
-    position: absolute;
-    top: 65%;
-    width: 100%;
-    border-top: 3px dashed #fff8e9;
-    opacity: 0.7;
-}
-
-.truck {
-    position: absolute;
-    bottom: 15px;
-    left: -220px;
-    width: 200px;
-    height: 100px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    animation: drive 15s linear infinite;
-}
-
-.truck img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-.truck-fallback {
-    font-size: 65px;
-    white-space: nowrap;
-}
-
-.bottom-grass {
-    height: 25px;
-    background: var(--green);
-}
-
-
-/* ANIMATIONS */
-
-@keyframes drive {
-    from {
-        left: -220px;
-    }
-
-    to {
-        left: calc(100% + 20px);
-    }
-}
-
-@keyframes float {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-8px);
-    }
-}
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes popIn {
-    from {
-        opacity: 0;
-        transform: scale(0.9);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
-}
-
-
-/* MOBILE RESPONSIVE */
+/* MOBILE */
 
 @media (max-width: 768px) {
 
-    .strawberry-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 25px 12px;
-    }
-
     .garden {
-        padding: 45px 16px 0;
+        margin: 15px;
+        padding: 15px 12px 0;
     }
 
-    .garden-section {
-        padding: 40px 15px 25px;
+    .strawberry-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px 8px;
     }
 
-    .garden-header {
-        padding-top: 35px;
+    .berry-number {
+        font-size: 10px;
+        padding: 3px 8px;
     }
 }
 
-@media (max-width: 420px) {
+@media (max-width: 450px) {
 
     .strawberry-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
-    .login-card {
-        padding: 35px 24px 25px;
+    .garden-section {
+        padding: 35px 10px 20px;
     }
 
-    .login-card h1 {
+    .garden-header h1 {
         font-size: 45px;
     }
 
-    .login-card h2 {
+    .garden-header h2 {
         font-size: 25px;
     }
 
-    .garden-header .mini-label {
-        font-size: 8px;
-    }
-
-    .message-card {
-        padding: 40px 22px 25px;
-    }
-
-    .message-card h2 {
-        font-size: 24px;
-    }
-
-    .music-button {
-        font-size: 10px;
-        padding: 9px 13px;
+    .berry-label {
+        font-size: 7px;
     }
 
     .truck {
         width: 150px;
         height: 85px;
-    }
-
-    .road {
-        height: 105px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-    }
-
-    .truck {
-        left: 10%;
     }
 }
