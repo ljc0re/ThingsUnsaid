@@ -1144,23 +1144,48 @@ h2 {
    STRAWBERRY DELIVERY TRUCK
 ========================================== */
 
-.truck-landscape {
-    position: relative;
 
-    width: 100%;
+<!-- STRAWBERRY HOUSE, LITTLE LJ AND TRUCK -->
 
-    overflow: hidden;
+<div class="truck-landscape" aria-hidden="true">
 
-    background: var(--cream);
+    <div class="grass">
 
-    border: 2px solid var(--brown);
-    border-radius: 12px;
+        <div class="grass-flowers">
+            ✿ &nbsp; ❀ &nbsp; ✿ &nbsp; ❀
+            &nbsp; ✿ &nbsp; ❀
+        </div>
 
-    margin-bottom: 20px;
+        <!-- STRAWBERRY HOUSE -->
+        <img
+            src="house.png"
+            class="strawberry-house"
+            alt=""
+        >
 
-    box-shadow: 0 4px 0 var(--shadow);
-}
+        <!-- LITTLE LJ -->
+        <img
+            src="lj.png"
+            class="little-lj"
+            alt=""
+        >
 
+    </div>
+
+    <!-- ROAD -->
+    <div class="road">
+
+        <div class="road-line"></div>
+
+        <div class="truck">
+            <img src="truck.png" alt="">
+        </div>
+
+    </div>
+
+    <div class="bottom-grass"></div>
+
+</div>
 
 /* GRASS ABOVE ROAD */
 
@@ -1592,4 +1617,60 @@ h2 {
     border-top: 3px dashed var(--cream);
     margin: 0 !important;
     padding: 0 !important;
+}
+
+/* ==========================================
+   LITTLE LJ BESIDE THE STRAWBERRY HOUSE
+========================================== */
+
+.little-lj {
+    position: absolute;
+
+    right: 205px;
+    bottom: 0;
+
+    width: 95px;
+    height: 120px;
+
+    object-fit: contain;
+    object-position: bottom;
+
+    z-index: 3;
+
+    filter: drop-shadow(2px 3px 0 #79605220);
+
+    pointer-events: none;
+    user-select: none;
+}
+
+/* MOBILE VERSION */
+
+@media (max-width: 450px) {
+
+    .little-lj {
+        right: 135px;
+        bottom: 0;
+
+        width: 65px;
+        height: 85px;
+    }
+}
+.little-lj {
+    animation: ljBounce 2.5s ease-in-out infinite;
+}
+
+@keyframes ljBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .little-lj {
+        animation: none;
+    }
 }
