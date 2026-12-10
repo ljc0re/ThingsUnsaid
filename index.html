@@ -1,834 +1,249 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="style.css">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Things Unsaid ♡</title>
-
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
-
-:root {
-  --pink: #f2b1ca;
-  --pink-light: #fff0f5;
-  --blue: #bce5e7;
-  --blue-light: #e8f8f6;
-  --yellow: #fff0b5;
-  --mint: #d9eee3;
-  --text: #817486;
-  --white: #fffdfb;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: 'Nunito', sans-serif;
-  color: var(--text);
-  background:
-    radial-gradient(circle, white 1.5px, transparent 2px)
-    0 0 / 13px 13px,
-    #d8eeee;
-  min-height: 100vh;
-}
-
-/* PASSWORD SCREEN */
-
-.login-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-  background: linear-gradient(135deg, #ccebea, #f8dce8);
-}
-
-.login-box {
-  width: 100%;
-  max-width: 420px;
-  padding: 35px 25px;
-  text-align: center;
-  background: white;
-  border: 7px solid #fff;
-  outline: 2px solid #edc1d4;
-  box-shadow: 0 10px 35px #8ebbb855;
-  position: relative;
-}
-
-.login-box h1 {
-  color: #df91b3;
-  font-size: 27px;
-  margin-bottom: 8px;
-}
-
-.login-box p {
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.login-icon {
-  font-size: 50px;
-}
-
-.login-box input {
-  width: 100%;
-  padding: 13px;
-  margin: 15px 0;
-  border: 1px solid #efc3d4;
-  border-radius: 5px;
-  background: #fff8fb;
-  text-align: center;
-  outline: none;
-  font-family: inherit;
-}
-
-.login-button {
-  border: none;
-  padding: 12px 28px;
-  border-radius: 25px;
-  background: #eaa5c1;
-  color: white;
-  font-weight: 900;
-  cursor: pointer;
-}
-
-.login-button:hover {
-  background: #d98caf;
-}
-
-.error {
-  color: #d67e9e;
-  font-size: 12px;
-  margin-top: 10px;
-  min-height: 18px;
-}
-
-/* MAIN WEBSITE */
-
-.website {
-  display: none;
-  width: min(1050px, calc(100% - 30px));
-  margin: 25px auto;
-  background: white;
-  border: 7px solid white;
-  outline: 1px solid #f2c5d7;
-  box-shadow: 0 8px 30px #8bbab044;
-}
-
-.lace {
-  height: 17px;
-  background: repeating-linear-gradient(
-    135deg,
-    #f5c7d9 0 5px,
-    white 5px 10px
-  );
-}
-
-header {
-  padding: 25px 30px;
-  background: linear-gradient(
-    110deg,
-    #fff0f5,
-    #fff9df,
-    #e6f7f3
-  );
-}
-
-.logo {
-  font-size: clamp(26px, 4vw, 42px);
-  font-weight: 900;
-  color: #e58eaf;
-  text-shadow: 2px 2px white;
-}
-
-.tagline {
-  color: #86b9b7;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-top: 8px;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  border-top: 1px dashed #eac5d4;
-  border-bottom: 1px dashed #eac5d4;
-}
-
-nav span {
-  padding: 12px 17px;
-  color: #82b8b9;
-  font-size: 13px;
-  font-weight: 900;
-}
-
-/* HERO */
-
-main {
-  padding: 22px 25px 35px;
-}
-
-.hero {
-  display: grid;
-  grid-template-columns: 1.3fr .7fr;
-  gap: 15px;
-  margin-bottom: 25px;
-}
-
-.hero-main {
-  min-height: 190px;
-  background: linear-gradient(135deg, #e5f7f5, #fff0f5);
-  border: 1px solid #f0c7d7;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 20px;
-  position: relative;
-}
-
-.hero-main h2 {
-  color: #df91b3;
-  font-size: 23px;
-}
-
-.hero-main p {
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.hero-emoji {
-  font-size: 47px;
-  margin-bottom: 8px;
-}
-
-.hero-info {
-  background: #fff8df;
-  border: 1px solid #f1d9ad;
-  padding: 18px;
-  text-align: center;
-}
-
-.hero-info h3 {
-  color: #87b7af;
-}
-
-.hero-info p {
-  font-size: 12px;
-  line-height: 1.9;
-}
-
-/* SECTION */
-
-.section-title {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #df91b3;
-  font-size: 20px;
-  font-weight: 900;
-  margin-bottom: 5px;
-}
-
-.section-title::after {
-  content: "";
-  flex: 1;
-  height: 8px;
-  background: repeating-linear-gradient(
-    90deg,
-    #f7d9e5 0 8px,
-    white 8px 13px
-  );
-}
-
-.counter {
-  font-size: 11px;
-  color: #8db9b2;
-  margin-left: auto;
-}
-
-.instruction {
-  font-size: 12px;
-  color: #99aaa7;
-  margin-bottom: 18px;
-}
-
-/* WISH GRID */
-
-.wish-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 13px;
-}
-
-.wish-card {
-  min-height: 145px;
-  position: relative;
-  border: 1px dashed #e8bfd0;
-  background: #fffdfb;
-  border-radius: 7px;
-  padding: 9px;
-  overflow: hidden;
-}
-
-.wish-message {
-  width: 100%;
-  height: 100%;
-  min-height: 125px;
-  background: linear-gradient(145deg, #fff8df, #fff0f5);
-  border-radius: 5px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 10px;
-}
-
-.wish-number {
-  font-size: 10px;
-  color: #8dbbb4;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.message-text {
-  color: #d783a6;
-  font-size: 13px;
-  font-weight: 800;
-  line-height: 1.6;
-  margin-top: 9px;
-  overflow-wrap: anywhere;
-}
-
-/* BANDAGE */
-
-.bandage {
-  position: absolute;
-  inset: 9px;
-  border: 1px solid #e7a9c0;
-  border-radius: 7px;
-  background: linear-gradient(145deg, #f7c6d7, #fce5ec);
-  box-shadow: 0 3px 0 #e5a8bd;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  cursor: pointer;
-  transition: transform .4s, opacity .4s;
-  z-index: 2;
-}
-
-.bandage::before,
-.bandage::after {
-  content: "";
-  position: absolute;
-  left: 12px;
-  right: 12px;
-  height: 5px;
-  border-radius: 50%;
-  background: #ffffff80;
-}
-
-.bandage::before {
-  top: 13px;
-}
-
-.bandage::after {
-  bottom: 13px;
-}
-
-.bandage:hover {
-  transform: translateY(-3px) rotate(-2deg);
-}
-
-.bandage-pad {
-  width: 48px;
-  height: 42px;
-  border-radius: 8px;
-  background: #fff0f5;
-  border: 1px solid #e9b4c7;
-  box-shadow: inset 0 0 0 5px #ffffff80;
-  display: grid;
-  place-items: center;
-  color: #df9bb6;
-  font-size: 20px;
-}
-
-.bandage-label {
-  font-size: 10px;
-  color: #a75f82;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.bandage-small {
-  font-size: 9px;
-  color: #b97998;
-}
-
-/* PEEL ANIMATION */
-
-.bandage.peeling {
-  transform: translate(80px, -80px) rotate(35deg);
-  opacity: 0;
-  pointer-events: none;
-}
-
-.wish-card.open .bandage {
-  display: none;
-}
-
-.wish-card.open {
-  border-style: solid;
-  background: #fff9e9;
-}
-
-.footer {
-  text-align: center;
-  padding: 20px;
-  color: #9dbeb8;
-  font-size: 11px;
-  border-top: 1px dashed #eac7d6;
-  margin-top: 25px;
-}
-
-@media (max-width: 760px) {
-  .wish-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 430px) {
-  .wish-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 9px;
-  }
-
-  main {
-    padding: 15px 12px;
-  }
-
-  nav span {
-    padding: 9px;
-    font-size: 11px;
-  }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO LJ — 55 Things Unsaid</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- PASSWORD PAGE -->
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
 
-<div class="login-screen" id="loginScreen">
-  <div class="login-box">
+<!-- PASSWORD SCREEN -->
+<section id="loginScreen" class="login-screen">
 
-    <div class="login-icon">🎀 🔐</div>
+    <div class="login-card">
 
-    <h1>Things Unsaid ♡</h1>
+        <div class="mini-label">A LITTLE GARDEN FOR YOU</div>
 
-    <p>
-      Password : LJ stands forrr???<br>
-      (all lowercase with no spacebar jaa)
-    </p>
+        <div class="login-strawberry">🍓</div>
 
-    <input
-      type="password"
-      id="password"
-      placeholder="Enter your answer"
-    >
+        <h1>To LJ,</h1>
 
-    <button
-      class="login-button"
-      id="enterButton"
-      type="button"
-    >
-      Open
-    </button>
+        <h2>55 Things Unsaid</h2>
 
-    <div class="error" id="error"></div>
-
-  </div>
-</div>
-
-
-<!-- MAIN WEBSITE -->
-
-<div class="website" id="website">
-
-  <div class="lace"></div>
-
-  <header>
-    <div class="logo">
-      ✿ Things Unsaid ✿
-    </div>
-
-    <div class="tagline">
-      55 LITTLE MESSAGES · TO LJ
-    </div>
-  </header>
-
-  <main>
-
-    <!-- INTRODUCTION -->
-
-    <section class="hero">
-
-      <div class="hero-main">
-
-        <div>
-          <div class="hero-emoji">🌷 🎀</div>
-
-          <h2>อะไรน้อ</h2>
-
-          <p>
-            Sometimes there are so many things<br>
-            I want to say but don't know how.<br>
-            So I put them all here, just for you. ♡
-          </p>
-        </div>
-
-      </div>
-
-      <aside class="hero-info">
-
-        <h3>✧ Information ✧</h3>
+        <div class="decorative-line">✿ ───── ✿ ───── ✿</div>
 
         <p>
-          There are <b>55 little messages</b>
-          waiting for you.
-
-          <br><br>
-
-          Click any bandage to reveal
-          something I've been wanting to say.
-
-          <br><br>
-
-          One peel, one little message. ♡
+            Some things are easier to grow<br>
+            than they are to say.
         </p>
 
-      </aside>
+        <form id="loginForm">
+
+            <label for="password">The garden's secret password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter password"
+                autocomplete="off"
+                autocapitalize="none"
+                spellcheck="false"
+                required
+            >
+
+            <p class="password-hint">
+                Hint: LJ stands forrr???<br>
+                All lowercase, no spaces.
+            </p>
+
+            <button type="submit" class="main-button">
+                Enter the garden ✿
+            </button>
+
+            <p id="errorMessage" class="error-message" aria-live="polite"></p>
+
+        </form>
+
+        <div class="login-footer">
+            GROWN WITH CARE · JUST FOR LJ
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAIN GARDEN -->
+<main id="garden" class="garden hidden">
+
+    <!-- MUSIC BUTTON -->
+    <button id="musicButton" class="music-button" aria-label="Toggle music">
+        ♫ <span id="musicText">Pause music</span>
+    </button>
+
+    <!-- HEADER -->
+    <header class="garden-header">
+
+        <div class="mini-label">
+            EST. WITH A LITTLE BIT OF CARE
+        </div>
+
+        <div class="header-decoration">
+            ✿ 🍓 ✿
+        </div>
+
+        <h1>TO LJ,</h1>
+
+        <h2>55 Things Unsaid</h2>
+
+        <p class="subtitle">
+            A little garden of things I never quite said.
+        </p>
+
+        <div class="decorative-line">
+            ───── ✿ ─────
+        </div>
+
+        <p class="garden-instruction">
+            55 strawberries, 55 little messages.<br>
+            Pick them one by one and see what's been growing here.
+        </p>
+
+    </header>
+
+
+    <!-- HARVEST COUNTER -->
+    <section class="harvest-counter">
+
+        <div class="counter-top">
+            <span>🧺 YOUR HARVEST</span>
+            <span id="harvestCount">0 / 55</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progressFill"></div>
+        </div>
+
+        <p id="progressText">
+            Your basket is waiting to be filled.
+        </p>
 
     </section>
 
 
-    <!-- MESSAGE COLLECTION -->
+    <!-- STRAWBERRY GARDEN -->
+    <section class="garden-section">
 
-    <div class="section-title">
+        <div class="garden-sign">
+            THE STRAWBERRY PATCH
+        </div>
 
-      ✿ 55 Things I Want to Tell You
+        <div id="strawberryGrid" class="strawberry-grid">
+            <!-- 55 strawberries generated by JavaScript -->
+        </div>
 
-      <span class="counter" id="counter">
-        0 / 55 opened
-      </span>
+    </section>
+
+
+    <!-- COMPLETION MESSAGE -->
+    <section id="completion" class="completion hidden">
+
+        <div class="completion-icon">🧺</div>
+
+        <h2>A basket full of little things.</h2>
+
+        <p>
+            All 55 strawberries have been harvested.<br>
+            Thank you for taking the time to read them all.
+        </p>
+
+        <button id="resetButton" class="main-button">
+            Plant the garden again ↻
+        </button>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="garden-footer">
+
+        <div>✿ 🍓 ✿</div>
+
+        <p>55 things, finally said.</p>
+
+        <small>GROWN ESPECIALLY FOR LJ</small>
+
+    </footer>
+
+
+    <!-- MOVING STRAWBERRY TRUCK -->
+    <div class="truck-landscape" aria-hidden="true">
+
+        <div class="grass">
+            ✿ &nbsp; ❀ &nbsp; ✿ &nbsp; ❀ &nbsp; ✿
+            &nbsp; ❀ &nbsp; ✿ &nbsp; ❀
+        </div>
+
+        <div class="road">
+
+            <div class="road-line"></div>
+
+            <div class="truck">
+
+                <img
+                    src="truck.png"
+                    alt=""
+                    onerror="this.hidden=true; this.nextElementSibling.hidden=false;"
+                >
+
+                <span class="truck-fallback" hidden>🚚🍓</span>
+
+            </div>
+
+        </div>
+
+        <div class="bottom-grass"></div>
 
     </div>
 
-    <p class="instruction">
-      Choose any bandage you like. Open them one by one! ♡
-    </p>
-
-    <section class="wish-grid" id="wishGrid"></section>
+</main>
 
 
-    <div class="footer">
-      Made with love, lace & 55 little things to tell you
-      ✧ ୨୧ ✧
+<!-- MESSAGE POPUP -->
+<div id="messageModal" class="modal hidden" role="dialog"
+     aria-modal="true" aria-labelledby="messageNumber">
+
+    <div class="message-card">
+
+        <button id="closeModal" class="close-button" aria-label="Close message">
+            ×
+        </button>
+
+        <div class="message-decoration">✿ 🍓 ✿</div>
+
+        <div class="mini-label">
+            FRESHLY PICKED FOR YOU
+        </div>
+
+        <h2 id="messageNumber">Strawberry No. 01</h2>
+
+        <div class="decorative-line">
+            ───── ♡ ─────
+        </div>
+
+        <p id="messageContent"></p>
+
+        <button id="continueButton" class="main-button">
+            Back to the garden
+        </button>
+
+        <div class="message-footer">
+            ONE OF 55 LITTLE THINGS
+        </div>
+
     </div>
-
-  </main>
 
 </div>
 
-<script>
+<script src="script.js"></script>
 
-/* ===================================
-   1. PASSWORD
-=================================== */
-
-// Change your password here.
-
-const SITE_PASSWORD = "lebronjames";
-
-function openWebsite() {
-
-  const password =
-    document.getElementById("password").value.trim();
-
-  const error =
-    document.getElementById("error");
-
-  if (
-    password.toLowerCase() ===
-    SITE_PASSWORD.toLowerCase()
-  ) {
-
-    document.getElementById("loginScreen").style.display = "none";
-
-    document.getElementById("website").style.display = "block";
-
-  } else {
-
-    error.textContent =
-      "Incorrect password! Try again naja";
-
-  }
-
-}
-
-document
-  .getElementById("enterButton")
-  .addEventListener("click", openWebsite);
-
-document
-  .getElementById("password")
-  .addEventListener("keydown", function(event) {
-
-    if (event.key === "Enter") {
-      openWebsite();
-    }
-
-  });
-
-
-/* ===================================
-   2. THE 55 THINGS I WANT TO TELL YOU
-=================================== */
-
-// Edit these messages however you like.
-
-const wishes = [
-
-"อยากบอกว่าขอบคุณที่เข้ามาเป็นส่วนหนึ่งในเรื่องราวของเรา",
-
-"อยากบอกว่าการมีคุณอยู่ตรงนี้มีความหมายมากนะ",
-
-"อยากให้รู้ว่าคุณเก่งกว่าที่ตัวเองคิด",
-
-"ขอบคุณสำหรับทุกช่วงเวลาที่ทำให้ยิ้มได้",
-
-"อยากให้คุณใจดีกับตัวเองเยอะ ๆ",
-
-"ไม่จำเป็นต้องสมบูรณ์แบบก็มีคุณค่าเสมอ",
-
-"ดีใจนะที่เราได้รู้จักกัน",
-
-"ขอบคุณที่เป็นตัวเองในแบบที่คุณเป็น",
-
-"อยากให้คุณภูมิใจในสิ่งเล็ก ๆ ที่ตัวเองทำได้",
-
-"วันที่เหนื่อยก็พักได้ ไม่ต้องเก่งตลอดเวลาก็ได้",
-
-"รอยยิ้มของคุณทำให้บรรยากาศรอบตัวสดใสขึ้น",
-
-"ขอบคุณที่ทำให้วันธรรมดาบางวันพิเศษขึ้น",
-
-"อยากให้คุณได้เจอแต่สิ่งที่อ่อนโยน",
-
-"ขอให้คุณไม่ลืมว่าตัวเองสำคัญแค่ไหน",
-
-"ฉันชื่นชมความพยายามของคุณนะ",
-
-"ขอบคุณที่มีเรื่องราวให้เราได้จดจำร่วมกัน",
-
-"อยากให้คุณได้ทำในสิ่งที่ตัวเองรัก",
-
-"ไม่ว่าวันนี้จะเป็นยังไง คุณก็ทำดีที่สุดแล้ว",
-
-"ขอให้มีเรื่องดี ๆ เข้ามาในวันที่ไม่คาดคิด",
-
-"อยากให้คุณหัวเราะได้อย่างเต็มที่บ่อย ๆ",
-
-"ขอบคุณสำหรับความทรงจำเล็ก ๆ ที่มีร่วมกัน",
-
-"คุณไม่จำเป็นต้องเปรียบเทียบตัวเองกับใครเลย",
-
-"อยากให้คุณเชื่อมั่นในทางที่ตัวเองเลือก",
-
-"ขอให้ความตั้งใจของคุณค่อย ๆ ออกดอกออกผล",
-
-"มีหลายเรื่องที่อยากขอบคุณ และนี่เป็นหนึ่งในนั้น",
-
-"อย่าลืมให้เวลาตัวเองได้พักและมีความสุขนะ",
-
-"คุณคู่ควรกับความรักและความปรารถนาดี",
-
-"ขอบคุณที่ทำให้เราได้รู้จักมุมมองใหม่ ๆ",
-
-"อยากให้ทุกความฝันของคุณมีโอกาสเป็นจริง",
-
-"ฉันหวังว่าคุณจะมองเห็นข้อดีในตัวเองมากขึ้น",
-
-"ขอให้มีคนรับฟังคุณในวันที่อยากเล่าอะไรสักอย่าง",
-
-"คุณทำให้ช่วงเวลาหนึ่งของเรากลายเป็นความทรงจำที่ดี",
-
-"อยากบอกว่าไม่ต้องรีบเติบโตไปกว่าที่พร้อม",
-
-"ขอบคุณสำหรับความใส่ใจ แม้จะเป็นเรื่องเล็กน้อย",
-
-"ขอให้คุณได้พบสถานที่ที่ทำให้รู้สึกเป็นตัวเอง",
-
-"อยากให้คุณกล้าลองสิ่งใหม่ ๆ ที่ทำให้ตื่นเต้น",
-
-"คุณมีเอกลักษณ์ในแบบที่ไม่มีใครแทนได้",
-
-"ขอให้วันพรุ่งนี้ใจดีกับคุณกว่าวันนี้",
-
-"ขอบคุณที่ทำให้เราได้ยิ้มกับเรื่องเล็ก ๆ",
-
-"อยากให้คุณรู้ว่าความพยายามของคุณไม่สูญเปล่า",
-
-"ถ้าวันไหนไม่ไหว ก็ไม่เป็นไรเลยนะ",
-
-"ขอให้คุณได้ฉลองความสำเร็จของตัวเองบ่อย ๆ",
-
-"อยากให้คุณเก็บช่วงเวลาดี ๆ เหล่านี้ไว้",
-
-"ขอบคุณที่เป็นหนึ่งในคนที่ทำให้เรื่องราวนี้น่าจดจำ",
-
-"ขอให้คุณได้อยู่ท่ามกลางคนที่เห็นคุณค่าในตัวคุณ",
-
-"อย่าลืมว่าคุณเดินทางมาไกลมากแล้ว",
-
-"อยากให้คุณมีความสุขกับสิ่งที่เป็นอยู่ในวันนี้",
-
-"ขอบคุณที่ทำให้โลกใบเล็ก ๆ ของเรามีสีสัน",
-
-"ขอให้คุณได้เจอเรื่องที่ทำให้หัวใจพองโต",
-
-"ฉันหวังว่าคุณจะใจดีกับตัวเองเหมือนที่ใจดีกับคนอื่น",
-
-"อยากบอกว่าทุกความทรงจำมีความหมายสำหรับเรา",
-
-"ขอให้คุณไม่หมดไฟกับสิ่งที่รัก",
-
-"ขอบคุณที่อ่านมาถึงตรงนี้นะ",
-
-"อยากให้รู้ว่ายังมีอีกหลายเรื่องดี ๆ รอคุณอยู่",
-
-"และสุดท้าย… ดีใจจริง ๆ ที่มีคุณอยู่ในเรื่องราวนี้"
-
-];
-
-
-/* ===================================
-   3. CREATE 55 BANDAGES
-=================================== */
-
-const grid = document.getElementById("wishGrid");
-
-const counter = document.getElementById("counter");
-
-let opened = 0;
-
-wishes.forEach((wish, index) => {
-
-  const card = document.createElement("article");
-
-  card.className = "wish-card";
-
-
-  // MESSAGE UNDER BANDAGE
-
-  const messageBox = document.createElement("div");
-
-  messageBox.className = "wish-message";
-
-
-  const number = document.createElement("div");
-
-  number.className = "wish-number";
-
-  number.textContent =
-    "NO. " + String(index + 1).padStart(2, "0");
-
-
-  const messageText = document.createElement("div");
-
-  messageText.className = "message-text";
-
-  messageText.textContent = wish;
-
-
-  messageBox.appendChild(number);
-
-  messageBox.appendChild(messageText);
-
-
-  // BANDAGE
-
-  const bandage = document.createElement("button");
-
-  bandage.type = "button";
-
-  bandage.className = "bandage";
-
-  bandage.setAttribute(
-    "aria-label",
-    "Open message " + (index + 1)
-  );
-
-  bandage.innerHTML = `
-    <div class="bandage-pad">♡</div>
-
-    <div class="bandage-label">
-      OPEN ME!
-    </div>
-
-    <div class="bandage-small">
-      MESSAGE ${String(index + 1).padStart(2, "0")}
-    </div>
-  `;
-
-
-  // PEEL INTERACTION
-
-  bandage.addEventListener("click", function() {
-
-    if (card.classList.contains("open")) {
-      return;
-    }
-
-    bandage.classList.add("peeling");
-
-    setTimeout(function() {
-
-      card.classList.add("open");
-
-      opened++;
-
-      counter.textContent =
-        opened + " / 55 opened";
-
-    }, 400);
-
-  });
-
-
-  card.appendChild(messageBox);
-
-  card.appendChild(bandage);
-
-  grid.appendChild(card);
-
-});
-
-</script>
-  
 </body>
 </html>
