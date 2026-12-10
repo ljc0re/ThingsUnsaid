@@ -1229,7 +1229,7 @@ h2 {
     align-items: center;
     justify-content: center;
 
-    animation: drive 20s linear infinite;
+    animation: drive 10s linear infinite;
 
     will-change: left;
 }
