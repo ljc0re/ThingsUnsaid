@@ -245,7 +245,7 @@ strawberryGrid.innerHTML = "";
         const berry = document.createElement("button");
 
         berry.type = "button";
-        berry.className = "";
+berry.className = "strawberry";
 
         berry.setAttribute(
             "aria-label",
