@@ -12,117 +12,118 @@ const STORAGE_KEY = "lj-strawberry-harvest-v1";
 // Replace these with your own messages.
 // ======================================
 
+
 const messages = [
 
     /* 01 */ "appreciate กับสิ่งเล็ก ๆ เสมอ ๆ นะลูก แล้วจะสังเกตเห็นว่าหลายสิ่งที่หนูทำมันดีมาก ๆ แล้ว",
 
     /* 02 */ "แอลเจเก่ง แต่ไม่จำเป็นต้องเก่งทุกเวลา หรือเก่งขึ้นทุกวัน แค่ตั้งใจทำหน้าที่ของตัวเองให้ดีก็พอแล้วนะ",
 
-    /* 03 */ "I hope you never forget how far you've come.",
+    /* 03 */ "พี่ดีใจที่ได้เจอแอลเจนะ🥳",
 
-    /* 04 */ "Not every day has to be productive.",
+    /* 04 */ "ความตั้งใจของหนูมีคนมองเห็นและชื่นชมมันอยู่เสมอเลย พี่คือหนึ่งในสิบล้านคนนั้น",
 
-    /* 05 */ "Take your time. There's no need to rush.",
+    /* 05 */ "ไม่ว่าแต่ละวันของแอลเจจะเป็นยังไง จะผิดหวังในตัวเองบ้าง จะเสียใจบ้างไม่เป็นไร ขอให้แอลเจรักตัวเองมาก ๆ นะลูก",
 
-    /* 06 */ "I hope you always find something worth smiling about.",
+    /* 06 */ "ขอให้ทุกเช้าของแอลเจเป็นการเริ่มต้นใหม่ที่ดีเสมอนะ",
 
-    /* 07 */ "Small progress is still progress.",
+    /* 07 */ "ตั้งใจเรียนน้า",
 
-    /* 08 */ "May the things you work hard for find their way to you.",
+    /* 08 */ "ไม่ว่าในอนาคตความฝันของหนูจะยังเหมือนเดิม หรืออาจจะเปลี่ยนไปแล้ว ขอให้หนูตั้งใจทำมันให้สำเร็จ พี่เอาใจช่วยเสมอ",
 
-    /* 09 */ "You don't have to figure everything out today.",
+    /* 09 */ "ขอให้หนูเจอแต่คนใจดี ใครเลวก็ทืบมันสะ",
 
-    /* 10 */ "I hope your favourite moments become beautiful memories.",
+    /* 10 */ "ขอให้หนูมีแฟนสวย ๆ หรือหล่อ ๆ (เอามาอวดพี่ด้วยนะ><)",
 
-    /* 11 */ "Give yourself credit for the little things.",
+    /* 11 */ "Take your time ไม่ต้องรีบร้อน ไม่ต้องมีคำตอบให้กับทุกสิ่งในชีวิต let it be ลูก เกิดคนเดียวตายคนเดียว ห้ะ",
 
-    /* 12 */ "Rest is just as important as moving forward.",
+    /* 12 */ "ในวันที่อะไรก็ไม่เป็นใจ อยากให้รู้ไว้ว่ามันคือปกติของชีวิต มันจะทำให้หนูเก่งและเข้มแข็งขึ้น ขอให้หนูผ่านมันไปได้อย่างราบรื่นนะลูก",
 
-    /* 13 */ "I hope you meet people who make life feel lighter.",
+    /* 13 */ "ขนฺตี ปรมํ ตโป ตีติกฺขา",
 
-    /* 14 */ "Keep doing the things that make you happy.",
+    /* 14 */ "การเป็นตัวเองในแบบที่สบายใจมันสำคัญกว่าการเป็นคนที่สมบูรณ์แบบ อย่ากดดันตัวเองมากนะลูก วัยหนูมันกำลังสนุกสนาน เต้นวะพวกเรา",
 
-    /* 15 */ "There is no perfect timeline for growing.",
+    /* 15 */ "มีเรื่องดี ๆ อีกมากมายในชีวิตที่แอลเจยังไม่ได้พบเจอ หวังว่าลูกจะได้สนุกกับการค้นพบมันต่อ ๆ ไป",
 
-    /* 16 */ "I hope you find comfort in the simplest things.",
+    /* 16 */ "กินข้าวให้ตรงเวลานอนให้เต็มอิ่มนะลูก",
 
-    /* 17 */ "Your efforts matter, even when nobody sees them.",
+    /* 17 */ "ขอให้หนูมีวันหยุดพักผ่อนเยอะ ๆ ได้ตื่นสาย กินของอร่อย ไม่ต้องรีบไปไหน",
 
-    /* 18 */ "It's okay to change your mind.",
+    /* 18 */ "ชอบทำสิ่งไหน ขอให้ได้ทำสิ่งนั้นนะ",
 
-    /* 19 */ "May your days be filled with good music and good food.",
+    /* 19 */ "เดินทางไปไหนมาไหนขอให้หนูปลอดภัย",
 
-    /* 20 */ "I hope you get enough sleep tonight.",
+    /* 20 */ "ขอให้แอลเจไม่เจ็บไม่ป่วยนะลูก",
 
-    /* 21 */ "Some of the best things take time to grow.",
+    /* 21 */ "อยากให้หนูมีเวลาว่าง ออกไปเดินเล่นมองท้องฟ้า มีเวลาให้ตัวเองบ่อย ๆ",
 
-    /* 22 */ "Don't forget to celebrate your small victories.",
+    /* 22 */ "Small progress is still progress!",
 
-    /* 23 */ "I hope your future holds many unexpected joys.",
+    /* 23 */ "ขอให้ได้เดบิวต์เร็ว ๆ นี้น้า เพราะยายคิดถึง",
 
-    /* 24 */ "You are allowed to have quiet days.",
+    /* 24 */ "เมื่อไหร่หนูจะมาเล่นทวิตลูก",
 
-    /* 25 */ "May you always have something to look forward to.",
+    /* 25 */ "ดูแลตัวเองดี ๆ นะ",
 
-    /* 26 */ "I hope your hard work brings you somewhere wonderful.",
+    /* 26 */ "ขอให้แอลเจสนุกกับการใช้ชีวิต และยังคงสนุกกับสิ่งที่รัก ถึงวันนึงมันจะกลายเป็นหน้าที่หรือความรับผิดชอบที่ต้องทำก็ตาม",
 
-    /* 27 */ "It's okay if today doesn't go according to plan.",
+    /* 27 */ "อยากเห็นแอลเจบนเวทีอีกจังเลยยย",
 
-    /* 28 */ "Keep a little room in your life for surprises.",
+    /* 28 */ "ความพยายามของหนูมีความหมายทั้งหมด ถึงบางครั้งผลลัพธ์จะไม่ได้ออกมาอย่างที่หนูตั้งใจก็ตาม",
 
-    /* 29 */ "I hope you get to visit all the places you dream of.",
+    /* 29 */ "พี่เชื่อในตัวหนูมาก ๆ",
 
-    /* 30 */ "May your favourite songs always find you at the right time.",
+    /* 30 */ "ขอให้หนูได้รับโอกาสดี ๆ เยอะ ๆ และอย่าลืมให้โอกาสตัวเองด้วยนะ",
 
-    /* 31 */ "There is beauty in being a work in progress.",
+    /* 31 */ "ไม่ต้องกลัวที่จะเริ่มต้นใหม่กับเรื่องอะไรก็ตามนะลูกเอ๋ย ลองทำมันให้หมดอะไรที่หนูอยากจะทำ",
 
-    /* 32 */ "I hope you get more reasons to laugh this year.",
+    /* 32 */ "วันไหนแอลเจรู้สึกว่าทำอะไรได้ไม่ดีเท่าที่หวัง ลองนึกถึงเรื่องที่ตัวเองเคยทำสำเร็จดูนะ",
 
-    /* 33 */ "Be patient with yourself while you're learning.",
+    /* 33 */ "สักวันนึงหนูจะย้อนกลับมามองตัวเองและภูมิใจมาก ๆ เหมือนกับที่พี่ภูมิใจในตัวหนูแน่นอน",
 
-    /* 34 */ "You don't need to have all the answers.",
+    /* 34 */ "ขอบคุณที่หนูตั้งใจทำในสิ่งที่รัก เพราะความตั้งใจนั้นให้อะไรกับตัวหนูและคนอื่น ๆ ได้มากเลย",
 
-    /* 35 */ "I hope you have people you can always count on.",
+    /* 35 */ "🕯️ถ้าจักรวาลมีจริง🕯️\n🕯️ถ้า manifest มีจริง🕯️\n🕯️ถ้าพระเยซูมีจริง🕯️\n🕯️ถ้าแก้วหน้าม้ามีจริง🕯️\nชาติหน้าพี่ขอเกิดเป็นอาม่าแท้ ๆ ของแอลเจ",
 
-    /* 36 */ "May your worries become a little smaller tomorrow.",
+    /* 36 */ "มาอัพไอจีบ่อย ๆ นะลูก อวยพรวันเกิดเพื่อนเป็นสิบสตอรี่พี่ก็จะดู",
 
-    /* 37 */ "Keep making memories worth remembering.",
+    /* 37 */ "ขอบคุณสำหรับช่วงเวลาดี ๆ ขอบคุณที่ตั้งใจร้องเพลงให้พี่ ๆ แฟนคลับฟังมาตลอดเลยนะ",
 
-    /* 38 */ "I hope you never stop being curious.",
+    /* 38 */ "ขอให้ได้ค้นพบเพลงเพราะ ๆ อีกมากมาย🎶",
 
-    /* 39 */ "Ordinary moments can be special too.",
+    /* 39 */ "หวังว่าหนูแอลจะยังคงมีความสุขกับเรื่องเล็ก ๆ ได้ แม้วันหนึ่งจะประสบความสำเร็จในเรื่องใหญ่ ๆ มากมายแล้วก็ตาม",
 
-    /* 40 */ "May life surprise you in the best possible ways.",
+    /* 40 */ "ขอให้มีเรื่องเล่าสนุก ๆ เยอะ ๆ แล้วอย่าลืมมาเล่าให้พี่ฟังด้วยนะ",
 
-    /* 41 */ "I hope you find courage when you need it most.",
+    /* 41 */ "หวังว่าหนูจะมีวันธรรมดาอีกหลายวันที่จบลงด้วยความรู้สึกว่าวันนี้เป็นวันที่ดีจัง",
 
-    /* 42 */ "It's never too late to try something new.",
+    /* 42 */ "อยากให้คิดไว้เสมอว่าทุกการเปลี่ยนแปลงในชีวิตพาแอลเจเข้าใกล้สิ่งที่ยิ่งใหญ่มากขึ้น ๆ แม้จะเป็นเพียงทีละนิดก็ตามนะ",
 
-    /* 43 */ "I hope your dreams continue to grow with you.",
+    /* 43 */ "ติดอยู่กับอดีตไปก็เสียดาย คิดถึงอนาคตไปก็กังวล อยู่กับปัจจุบันสิยั่งยืน",
 
-    /* 44 */ "Remember to enjoy the journey, not just the destination.",
+    /* 44 */ "พี่ให้แอลเจเป็นหลานรักอันดับ 3 รองจากหลานแท้ ๆ ของพี่",
 
-    /* 45 */ "May you find happiness in your own way.",
+    /* 45 */ "พี่อยากอวดเฉย ๆ ว่าเว็บนี้พี่เขียนโค้ด ทำกราฟิกเองเลยนะ😋 เพื่อแอลเจนะลูกกกก",
 
-    /* 46 */ "I hope the things you care about continue to inspire you.",
+    /* 46 */ "ถ้าวันนึงมีคนถามว่าช่วงไหนของชีวิตที่มีความสุขที่สุด หวังว่าลูกจะมีคำตอบเยอะจนเลือกไม่ถูกเลยล่ะ",
 
-    /* 47 */ "Some days are simply meant for resting.",
+    /* 47 */ "เติบโตสมวัยหัวใจแข็งแรงนะลูก",
 
-    /* 48 */ "I hope you make time for the things you enjoy.",
+    /* 48 */ "พี่อยากให้รู้ว่าพี่คอยดูหนูทำตามความฝันอยู่เสมอก็จริง แต่พี่ไม่ได้คาดหวังอะไรไปมากกว่าให้หนูมีความสุขนะ",
 
-    /* 49 */ "May you always find a reason to keep creating.",
+    /* 49 */ "ให้พี่เป็นยายแท้ ๆ ได้ยัง",
 
-    /* 50 */ "I hope the next chapter brings you good memories.",
+    /* 50 */ "กลับไปดูคลิปแอลเจเมื่อไหร่ก็ยิ้มได้เสมอ ขอบคุณที่เป็นกำลังใจให้พี่มาตลอดเลยนะลูก",
 
-    /* 51 */ "Thank you for being yourself.",
+    /* 51 */ "ถ้าพี่รวยพี่จะจ้างคอร์ติสไปแห่รถหน้าบ้านแอลเจ บอกเฉย ๆ",
 
-    /* 52 */ "Here's to everything you've accomplished so far.",
+    /* 52 */ "สมาธิสั้นกำเริบยัง",
 
-    /* 53 */ "Here's to everything that's still waiting for you.",
+    /* 53 */ "ผ่านมา 1 ปีที่พี่ได้รู้จักแอลเจทำให้พี่มี goal เพิ่มขึ้นมาอีก 1 อย่างคือพี่จะไปตะโกนเลอบรอนเจมในงานเดบิวต์หนูสักวันแน่นอน",
 
-    /* 54 */ "I hope life treats you gently.",
+    /* 54 */ "ขอให้ได้ไปเที่ยวทุก ๆ ที่ที่หนูอยากไปเลยนะ",
 
-    /* 55 */ "And finally, thank you for harvesting every little thing I wanted to say."
+    /* 55 */ "Yayyyy thank you for harvesting every little thing P Kaopun wanted to say มีความสุขในทุกวันนะลูกนะ"
 
 ];
 
