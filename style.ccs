@@ -1,559 +1,426 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+/* =====================================
+   VINTAGE KAWAII STRAWBERRY GARDEN
+   Paste at the bottom of style.css
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&family=Playfair+Display:wght@500;700;900&display=swap');
 
 :root {
-  --pink: #f2b1ca;
-  --pink-light: #fff0f5;
-  --blue: #bce5e7;
-  --blue-light: #e8f8f6;
-  --yellow: #fff0b5;
-  --mint: #d9eee3;
-  --text: #817486;
-  --white: #fffdfb;
-}
-
-* {
-  box-sizing: border-box;
+    --cream: #fff4d9;
+    --red: #d98b9c;
+    --dark-red: #b97586;
+    --pink: #f5d1d5;
+    --green: #a5b58b;
+    --dark-green: #796052;
+    --light-green: #e9dcc8;
+    --brown: #796052;
+    --white: #fff9ec;
 }
 
 body {
-  margin: 0;
-  font-family: 'Nunito', sans-serif;
-  color: var(--text);
-  background:
-    radial-gradient(circle, white 1.5px, transparent 2px)
-    0 0 / 13px 13px,
-    #d8eeee;
-  min-height: 100vh;
+    font-family: 'Nunito', sans-serif;
+    background-color: #fff5e5;
+    background-image:
+        linear-gradient(
+            90deg,
+            #e9a0ad45 50%,
+            transparent 50%
+        ),
+        linear-gradient(
+            #e9a0ad45 50%,
+            transparent 50%
+        );
+    background-size: 32px 32px;
+    color: var(--brown);
 }
 
-/* PASSWORD SCREEN */
+/* PASSWORD ENTRANCE */
 
-.login-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-  background: linear-gradient(135deg, #ccebea, #f8dce8);
+.login-card {
+    position: relative;
+    max-width: 400px;
+    padding: 65px 25px 30px;
+    border: 2px dashed var(--brown);
+    outline: 7px solid #ffffff80;
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: 4px 5px 0 #79605225;
 }
 
-.login-box {
-  width: 100%;
-  max-width: 420px;
-  padding: 35px 25px;
-  text-align: center;
-  background: white;
-  border: 7px solid #fff;
-  outline: 2px solid #edc1d4;
-  box-shadow: 0 10px 35px #8ebbb855;
-  position: relative;
+/* STRIPED SHOP AWNING */
+
+.login-card::before,
+.garden-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+
+    background:
+        repeating-linear-gradient(
+            90deg,
+            #df92a3 0px,
+            #df92a3 23px,
+            #fff4d9 23px,
+            #fff4d9 46px
+        );
+
+    border-bottom: 2px solid var(--brown);
+    border-radius: 16px 16px 12px 12px;
+
+    box-shadow: 0 4px 0 #79605220;
 }
 
-.login-box h1 {
-  color: #df91b3;
-  font-size: 27px;
-  margin-bottom: 8px;
+.login-card h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 45px;
+    color: var(--red);
+    text-shadow: 2px 2px 0 var(--cream);
 }
 
-.login-box p {
-  font-size: 13px;
-  line-height: 1.8;
+.login-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--brown);
 }
 
-.login-icon {
-  font-size: 50px;
+.login-strawberry {
+    font-size: 60px;
 }
 
-.login-box input {
-  width: 100%;
-  padding: 13px;
-  margin: 15px 0;
-  border: 1px solid #efc3d4;
-  border-radius: 5px;
-  background: #fff8fb;
-  text-align: center;
-  outline: none;
-  font-family: inherit;
+#password {
+    background: #fffdf7;
+    border: 2px dashed #b9a18a;
+    border-radius: 12px;
 }
 
-.login-button {
-  border: none;
-  padding: 12px 28px;
-  border-radius: 25px;
-  background: #eaa5c1;
-  color: white;
-  font-weight: 900;
-  cursor: pointer;
+.main-button {
+    background: #e9a0ad;
+    color: #fffdf7;
+    border: 2px dashed var(--brown);
+    border-radius: 30px;
+    box-shadow: 0 3px 0 #b9a18a;
+    font-weight: 800;
 }
 
-.login-button:hover {
-  background: #d98caf;
+.main-button:hover {
+    background: #d98b9c;
 }
 
-.error {
-  color: #d67e9e;
-  font-size: 12px;
-  margin-top: 10px;
-  min-height: 18px;
+/* MAIN WEBSITE FRAME */
+
+.garden {
+    position: relative;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 22px 20px 0;
+    background: #fff4d950;
+    border: 2px dashed var(--brown);
+    border-radius: 25px;
+    outline: 7px solid #ffffff60;
 }
 
-/* MAIN WEBSITE */
+/* HEADER / SHOP FRONT */
 
-.website {
-  display: none;
-  width: min(1050px, calc(100% - 30px));
-  margin: 25px auto;
-  background: white;
-  border: 7px solid white;
-  outline: 1px solid #f2c5d7;
-  box-shadow: 0 8px 30px #8bbab044;
+.garden-header {
+    position: relative;
+    background: var(--white);
+    border: 2px solid var(--brown);
+    border-radius: 18px;
+    padding: 65px 15px 25px;
+    box-shadow: 0 4px 0 #79605225;
+    margin-bottom: 18px;
 }
 
-.lace {
-  height: 17px;
-  background: repeating-linear-gradient(
-    135deg,
-    #f5c7d9 0 5px,
-    white 5px 10px
-  );
+.garden-header h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(48px, 9vw, 75px);
+    color: #d98b9c;
+    font-weight: 400;
+    text-shadow:
+        2px 2px 0 #fff4d9,
+        3px 3px 0 #b9a18a;
 }
 
-header {
-  padding: 25px 30px;
-  background: linear-gradient(
-    110deg,
-    #fff0f5,
-    #fff9df,
-    #e6f7f3
-  );
+.garden-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 5vw, 40px);
+    font-weight: 900;
+    color: var(--brown);
 }
 
-.logo {
-  font-size: clamp(26px, 4vw, 42px);
-  font-weight: 900;
-  color: #e58eaf;
-  text-shadow: 2px 2px white;
+.mini-label {
+    color: #a58b78;
+    letter-spacing: 2px;
+    font-size: 9px;
+    font-weight: 900;
 }
 
-.tagline {
-  color: #86b9b7;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-top: 8px;
+.subtitle {
+    color: #b97586;
 }
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  border-top: 1px dashed #eac5d4;
-  border-bottom: 1px dashed #eac5d4;
+.decorative-line {
+    color: #d98b9c;
 }
 
-nav span {
-  padding: 12px 17px;
-  color: #82b8b9;
-  font-size: 13px;
-  font-weight: 900;
+/* MUSIC BUTTON */
+
+.music-button {
+    position: sticky;
+    display: block;
+    margin: 0 0 12px auto;
+    top: 10px;
+    right: auto;
+    border: 2px dashed var(--brown);
+    background: var(--white);
+    color: var(--brown);
+    font-weight: 800;
+    border-radius: 25px;
 }
 
-/* HERO SECTION */
+/* HARVEST COUNTER */
 
-main {
-  padding: 22px 25px 35px;
+.harvest-counter {
+    max-width: 100%;
+    padding: 18px;
+    margin-bottom: 38px;
+    background: var(--white);
+    border: 2px solid var(--brown);
+    border-radius: 10px;
+    box-shadow: 0 3px 0 #79605220;
 }
 
-.hero {
-  display: grid;
-  grid-template-columns: 1.3fr .7fr;
-  gap: 15px;
-  margin-bottom: 25px;
+.counter-top {
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: 900;
 }
 
-.hero-main {
-  min-height: 190px;
-  background: linear-gradient(135deg, #e5f7f5, #fff0f5);
-  border: 1px solid #f0c7d7;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 20px;
-  position: relative;
+.progress-track {
+    background: #eed8c6;
+    border: 1px solid #b9a18a;
+    height: 14px;
 }
 
-.hero-main h2 {
-  color: #df91b3;
-  font-size: 23px;
+#progressFill {
+    background: repeating-linear-gradient(
+        45deg,
+        #df92a3 0px,
+        #df92a3 8px,
+        #f5d1d5 8px,
+        #f5d1d5 16px
+    );
 }
 
-.hero-main p {
-  font-size: 13px;
-  line-height: 1.8;
+/* STRAWBERRY PATCH */
+
+.garden-section {
+    background: var(--white);
+    border: 2px solid var(--brown);
+    border-radius: 12px;
+    padding: 40px 18px 25px;
+    box-shadow: 0 4px 0 #79605220;
 }
 
-.hero-emoji {
-  font-size: 47px;
-  margin-bottom: 8px;
+.garden-sign {
+    background: #e9a0ad;
+    color: #fffdf7;
+    border: 2px dashed var(--brown);
+    border-radius: 30px;
+    padding: 10px 18px;
+    font-size: 10px;
+    letter-spacing: 1px;
 }
 
-.hero-info {
-  background: #fff8df;
-  border: 1px solid #f1d9ad;
-  padding: 18px;
-  text-align: center;
+.strawberry-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 22px 10px;
 }
 
-.hero-info h3 {
-  color: #87b7af;
+.berry-graphic {
+    max-width: 115px;
 }
 
-.hero-info p {
-  font-size: 12px;
-  line-height: 1.9;
+.berry-graphic img {
+    filter: drop-shadow(2px 3px 0 #79605220);
 }
 
-/* SECTION TITLE */
-
-.section-title {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #df91b3;
-  font-size: 20px;
-  font-weight: 900;
-  margin-bottom: 5px;
+.berry-number {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 12px;
+    color: var(--brown);
+    background: #f5d1d5;
+    border: 1px dashed #b9a18a;
+    border-radius: 20px;
+    padding: 3px 12px;
 }
 
-.section-title::after {
-  content: "";
-  flex: 1;
-  height: 8px;
-  background: repeating-linear-gradient(
-    90deg,
-    #f7d9e5 0 8px,
-    white 8px 13px
-  );
+.berry-label {
+    font-size: 8px;
+    font-weight: 700;
+    color: #b97586;
 }
 
-.counter {
-  font-size: 11px;
-  color: #8db9b2;
-  margin-left: auto;
+.strawberry:hover {
+    transform: translateY(-5px) rotate(-7deg);
 }
 
-.instruction {
-  font-size: 12px;
-  color: #99aaa7;
-  margin-bottom: 18px;
+.strawberry.harvested .berry-graphic img {
+    opacity: 0.3;
 }
 
-/* MESSAGE GRID */
+/* MESSAGE POPUP */
 
-.wish-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 13px;
+.modal {
+    background: #79605265;
+    backdrop-filter: blur(4px);
 }
 
-.wish-card {
-  min-height: 145px;
-  position: relative;
-  border: 1px dashed #e8bfd0;
-  background: #fffdfb;
-  border-radius: 7px;
-  padding: 9px;
-  overflow: hidden;
+.message-card {
+    position: relative;
+    border: 2px dashed var(--brown);
+    outline: 6px solid #f5d1d5;
+    border-radius: 20px;
+    background: var(--white);
+    padding: 45px 25px 25px;
 }
 
-.wish-message {
-  width: 100%;
-  height: 100%;
-  min-height: 125px;
-  background: linear-gradient(145deg, #fff8df, #fff0f5);
-  border-radius: 5px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 10px;
+.message-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 15px;
+
+    background: repeating-linear-gradient(
+        90deg,
+        #e9a0ad 0px,
+        #e9a0ad 15px,
+        #fff4d9 15px,
+        #fff4d9 30px
+    );
+
+    border-bottom: 1px dashed var(--brown);
 }
 
-.wish-number {
-  font-size: 10px;
-  color: #8dbbb4;
-  font-weight: 900;
-  letter-spacing: 1px;
+.message-card h2 {
+    color: #b97586;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
 }
 
-.message-text {
-  color: #d783a6;
-  font-size: 13px;
-  font-weight: 800;
-  line-height: 1.6;
-  margin-top: 9px;
-  overflow-wrap: anywhere;
+#messageContent {
+    background: #fff4d9;
+    border: 1px dashed #b9a18a;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 14px;
 }
 
-/* BANDAGE */
-
-.bandage {
-  position: absolute;
-  inset: 9px;
-  border: 1px solid #e7a9c0;
-  border-radius: 7px;
-  background: linear-gradient(145deg, #f7c6d7, #fce5ec);
-  box-shadow: 0 3px 0 #e5a8bd;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  cursor: pointer;
-  transition: transform .4s, opacity .4s;
-  z-index: 2;
+.close-button {
+    color: var(--brown);
+    font-weight: 800;
 }
 
-.bandage::before,
-.bandage::after {
-  content: "";
-  position: absolute;
-  left: 12px;
-  right: 12px;
-  height: 5px;
-  border-radius: 50%;
-  background: #ffffff80;
+/* COMPLETION CARD */
+
+.completion {
+    border: 2px dashed var(--brown);
+    background: var(--white);
+    border-radius: 15px;
 }
 
-.bandage::before {
-  top: 13px;
+/* STRAWBERRY DELIVERY TRUCK */
+
+.truck-landscape {
+    border: 2px solid var(--brown);
+    border-radius: 10px;
+    margin-bottom: 20px;
 }
 
-.bandage::after {
-  bottom: 13px;
+.grass {
+    background: #c6cba9;
+    color: #fff4d9;
 }
 
-.bandage:hover {
-  transform: translateY(-3px) rotate(-2deg);
+.road {
+    background: #d8c2aa;
+    border-color: #b9a18a;
+    height: 125px;
 }
 
-.bandage-pad {
-  width: 48px;
-  height: 42px;
-  border-radius: 8px;
-  background: #fff0f5;
-  border: 1px solid #e9b4c7;
-  box-shadow: inset 0 0 0 5px #ffffff80;
-  display: grid;
-  place-items: center;
-  color: #df9bb6;
-  font-size: 20px;
+.truck {
+    width: 200px;
+    height: 100px;
+    animation: drive 18s linear infinite;
 }
 
-.bandage-label {
-  font-size: 10px;
-  color: #a75f82;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.bandage-small {
-  font-size: 9px;
-  color: #b97998;
-}
-
-/* PEEL ANIMATION */
-
-.bandage.peeling {
-  transform: translate(80px, -80px) rotate(35deg);
-  opacity: 0;
-  pointer-events: none;
-}
-
-.wish-card.open .bandage {
-  display: none;
-}
-
-.wish-card.open {
-  border-style: solid;
-  background: #fff9e9;
+.bottom-grass {
+    background: #c6cba9;
 }
 
 /* FOOTER */
 
-.footer {
-  text-align: center;
-  padding: 20px;
-  color: #9dbeb8;
-  font-size: 11px;
-  border-top: 1px dashed #eac7d6;
-  margin-top: 25px;
+.garden-footer {
+    padding: 30px 10px;
 }
 
-/* RESPONSIVE */
-
-@media (max-width: 760px) {
-  .wish-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-  }
+.garden-footer p {
+    color: #b97586;
+    font-family: 'Pacifico', cursive;
+    font-size: 19px;
 }
 
-@media (max-width: 430px) {
-  .wish-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 9px;
-  }
+/* MOBILE */
 
-  main {
-    padding: 15px 12px;
-  }
+@media (max-width: 768px) {
 
-  nav span {
-    padding: 9px;
-    font-size: 11px;
-  }
+    .garden {
+        margin: 15px;
+        padding: 15px 12px 0;
+    }
 
-/* =================================
-   VINYL MUSIC PLAYER
-================================= */
+    .strawberry-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px 8px;
+    }
 
-.music-section {
-  margin: 30px 0;
-  padding: 20px;
-  background: linear-gradient(
-    135deg,
-    #fff0f5,
-    #fff9df,
-    #e6f7f3
-  );
-  border: 1px solid #efc5d6;
-  position: relative;
+    .berry-number {
+        font-size: 10px;
+        padding: 3px 8px;
+    }
 }
 
-.music-heading {
-  text-align: center;
-  font-size: 14px;
-  font-weight: 900;
-  letter-spacing: 2px;
-  color: #d98eae;
-  margin-bottom: 20px;
-}
+@media (max-width: 450px) {
 
-.vinyl-player {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 35px;
-  flex-wrap: wrap;
-}
+    .strawberry-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 
-.record-area {
-  position: relative;
-  width: 190px;
-  height: 190px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+    .garden-section {
+        padding: 35px 10px 20px;
+    }
 
-.vinyl {
-  width: 175px;
-  height: 175px;
-  border-radius: 50%;
-  position: relative;
-  background:
-    repeating-radial-gradient(
-      circle,
-      #555 0px,
-      #555 2px,
-      #292929 3px,
-      #171717 5px
-    );
-  box-shadow: 0 5px 10px #7775;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+    .garden-header h1 {
+        font-size: 45px;
+    }
 
-.vinyl::before {
-  content: "";
-  position: absolute;
-  width: 155px;
-  height: 155px;
-  border: 1px solid #ffffff35;
-  border-radius: 50%;
-}
+    .garden-header h2 {
+        font-size: 25px;
+    }
 
-.vinyl-label {
-  width: 65px;
-  height: 65px;
-  border-radius: 50%;
-  background: #f1b3cb;
-  border: 4px solid #fff0f5;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: white;
-  z-index: 2;
-}
+    .berry-label {
+        font-size: 7px;
+    }
 
-.vinyl-label span {
-  font-size: 22px;
-}
-
-.vinyl-label small {
-  font-size: 7px;
-  letter-spacing: 1px;
-  font-weight: 900;
-}
-
-.vinyl.playing {
-  animation: spinVinyl 3s linear infinite;
-}
-
-@keyframes spinVinyl {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-/* TONEARM */
-
-.tonearm {
-  position: absolute;
-  width: 8px;
-  height: 95px;
-  background: #d5b5a5;
-  border: 2px solid white;
-  border-radius: 10px;
-  right: -1px;
-  top: 0;
-  transform: rotate(25deg);
-  transform-origin: top center;
-  z-index: 3;
-  transition: transform .5s;
-}
-
-.tonearm-head {
-  position: absolute;
-  width: 18px;
-  height: 23px;
-  background: #e9a9c2;
-  border: 2px solid white;
-  border-radius: 5px;
-  bottom: -7px;
-  left: -7px;
+    .truck {
+        width: 150px;
+        height: 85px;
+    }
 }
