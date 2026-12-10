@@ -138,7 +138,7 @@ const passwordInput = document.getElementById("password");
 const errorMessage = document.getElementById("errorMessage");
 
 const garden = document.getElementById("garden");
-const strawberryGrid = document.getElementById("strawberryGrid");
+const Grid = document.getElementById("Grid");
 
 const harvestCount = document.getElementById("harvestCount");
 const progressFill = document.getElementById("progressFill");
@@ -236,7 +236,7 @@ loginForm.addEventListener("submit", function(event) {
 
 function renderGarden() {
 
-    strawberryGrid.innerHTML = "";
+    Grid.innerHTML = "";
 
     messages.forEach((message, index) => {
 
@@ -245,11 +245,11 @@ function renderGarden() {
         const berry = document.createElement("button");
 
         berry.type = "button";
-        berry.className = "strawberry";
+        berry.className = "";
 
         berry.setAttribute(
             "aria-label",
-            "Harvest strawberry " + number
+            "Harvest  " + number
         );
 
         if (harvested.has(index)) {
