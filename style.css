@@ -1145,47 +1145,16 @@ h2 {
 ========================================== */
 
 
-<!-- STRAWBERRY HOUSE, LITTLE LJ AND TRUCK -->
-
-<div class="truck-landscape" aria-hidden="true">
-
-    <div class="grass">
-
-        <div class="grass-flowers">
-            ✿ &nbsp; ❀ &nbsp; ✿ &nbsp; ❀
-            &nbsp; ✿ &nbsp; ❀
-        </div>
-
-        <!-- STRAWBERRY HOUSE -->
-        <img
-            src="house.png"
-            class="strawberry-house"
-            alt=""
-        >
-
-        <!-- LITTLE LJ -->
-        <img
-            src="lj.png"
-            class="little-lj"
-            alt=""
-        >
-
-    </div>
-
-    <!-- ROAD -->
-    <div class="road">
-
-        <div class="road-line"></div>
-
-        <div class="truck">
-            <img src="truck.png" alt="">
-        </div>
-
-    </div>
-
-    <div class="bottom-grass"></div>
-
-</div>
+.truck-landscape {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: var(--cream);
+    border: 2px solid var(--brown);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 0 var(--shadow);
+}
 
 /* GRASS ABOVE ROAD */
 
@@ -1673,4 +1642,39 @@ h2 {
     .little-lj {
         animation: none;
     }
+}
+
+/* House and LJ scenery */
+.truck-landscape .grass {
+    position: relative;
+    height: 200px;
+    background: linear-gradient(to bottom, var(--cream) 65%, #c6cba9 65%);
+    overflow: hidden;
+}
+.grass-flowers {
+    position: absolute;
+    bottom: 5px;
+    left: 12px;
+    width: 40%;
+    overflow: hidden;
+    text-align: left;
+}
+.strawberry-house {
+    position: absolute;
+    right: 15px;
+    bottom: 0;
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    object-position: bottom;
+    z-index: 2;
+    pointer-events: none;
+}
+.truck { z-index: 3; }
+#messageContent { display: block; text-align: center; }
+@media (max-width: 450px) {
+    .truck-landscape .grass { height: 145px; }
+    .strawberry-house { width: 125px; height: 135px; right: 8px; }
+    .little-lj { right: 133px; width: 65px; height: 85px; }
+    .grass-flowers { font-size: 12px; letter-spacing: 3px; width: 25%; }
 }
