@@ -3,7 +3,7 @@
 // SETTINGS
 // ======================================
 
-const PASSWORD = "lebronjames";
+const PASSWORD = "yashica";
 const STORAGE_KEY = "lj-strawberry-harvest-v1";
 
 
@@ -14,9 +14,9 @@ const STORAGE_KEY = "lj-strawberry-harvest-v1";
 
 const messages = [
 
-    /* 01 */ "I hope today is a little kinder to you.",
+    /* 01 */ "appreciate กับสิ่งเล็ก ๆ เสมอ ๆ นะลูก แล้วจะสังเกตเห็นว่าหลายสิ่งที่หนูทำมันดีมาก ๆ แล้ว",
 
-    /* 02 */ "You deserve good things, even on ordinary days.",
+    /* 02 */ "แอลเจเก่ง แต่ไม่จำเป็นต้องเก่งทุกเวลา หรือเก่งขึ้นทุกวัน แค่ตั้งใจทำหน้าที่ของตัวเองให้ดีก็พอแล้วนะ",
 
     /* 03 */ "I hope you never forget how far you've come.",
 
