@@ -138,7 +138,7 @@ const passwordInput = document.getElementById("password");
 const errorMessage = document.getElementById("errorMessage");
 
 const garden = document.getElementById("garden");
-const Grid = document.getElementById("Grid");
+const strawberryGrid = document.getElementById("strawberryGrid");
 
 const harvestCount = document.getElementById("harvestCount");
 const progressFill = document.getElementById("progressFill");
@@ -236,7 +236,7 @@ loginForm.addEventListener("submit", function(event) {
 
 function renderGarden() {
 
-    Grid.innerHTML = "";
+strawberryGrid.innerHTML = "";
 
     messages.forEach((message, index) => {
 
