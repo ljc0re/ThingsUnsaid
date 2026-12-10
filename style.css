@@ -1853,3 +1853,18 @@ h2 {
         display: none;
     }
 }
+/* FORCE SKY COLOUR */
+
+.truck-landscape .grass {
+    background: linear-gradient(
+        to bottom,
+        #d5e5eb 0%,
+        #d5e5eb 65%,
+        #c6cba9 65%,
+        #c6cba9 100%
+    ) !important;
+}
+
+.sky-clouds {
+    background: transparent !important;
+}
