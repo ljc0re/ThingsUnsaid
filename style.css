@@ -1203,6 +1203,7 @@ h2 {
 
 .road-line {
     position: absolute;
+   
     top: 50%;
     left: 0;
     transform: translateY(-50%);
@@ -1228,7 +1229,7 @@ h2 {
     align-items: center;
     justify-content: center;
 
-    animation: drive 18s linear infinite;
+    animation: drive 20s linear infinite;
 
     will-change: left;
 }
@@ -1575,4 +1576,20 @@ h2 {
         animation: none !important;
         left: 10%;
     }
+}
+.road {
+    position: relative !important;
+}
+
+.road-line {
+    position: absolute !important;
+    top: 50% !important;
+    bottom: auto !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 0 !important;
+    transform: translateY(-50%) !important;
+    border-top: 3px dashed var(--cream);
+    margin: 0 !important;
+    padding: 0 !important;
 }
