@@ -1979,3 +1979,56 @@ h2 {
     .sky-clouds .cloud-3 { left: 60%; }
     .sky-clouds .cloud-4 { left: 85%; }
 }
+/* FEEDBACK BOX */
+
+.feedback-section {
+    background: var(--white);
+    border: 2px dashed var(--brown);
+    border-radius: 18px;
+    padding: 30px 20px;
+    margin: 25px 0;
+    text-align: center;
+    box-shadow: 0 4px 0 var(--shadow);
+}
+
+.feedback-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-red);
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.feedback-section p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--brown);
+}
+
+.feedback-section textarea {
+    display: block;
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    margin: 20px 0;
+    background: var(--cream);
+    border: 1px dashed var(--light-brown);
+    border-radius: 12px;
+    color: var(--brown);
+    font-family: inherit;
+    font-size: 13px;
+    resize: vertical;
+    outline: none;
+}
+
+.feedback-section textarea:focus {
+    border-color: var(--dark-red);
+}
+
+.feedback-section textarea::placeholder {
+    color: var(--light-brown);
+}
+
+.feedback-section .main-button {
+    width: 100%;
+    margin-bottom: 25px;
+}
