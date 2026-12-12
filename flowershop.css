@@ -1,3 +1,509 @@
- .flower-shop{position:absolute;left:25px;right:auto;bottom:10px;width:200px;max-height:100%;padding:0;margin:0;background:transparent;border:0;box-shadow:none;cursor:pointer;z-index:10;transition:transform .3s ease;color:#796052}.flower-shop img{display:block;width:100%;height:auto;max-height:200px;object-fit:contain}.flower-shop:hover{transform:translateY(-5px)}
-#flowerShopScreen{min-height:100vh;padding:25px 15px;color:#796052;background:#fff4df;background-image:linear-gradient(90deg,#efb4be25 50%,transparent 50%),linear-gradient(#efb4be25 50%,transparent 50%);background-size:32px 32px}#flowerShopScreen [hidden],#flowerShopScreen[hidden]{display:none!important}.florist-container{max-width:680px;margin:auto;padding:25px;background:#fff4df;border:2px dashed #b9a18a;border-radius:22px;box-shadow:0 5px 0 #79605215}.florist-back,.florist-secondary{border:0;background:transparent;color:#796052;font:inherit;font-size:12px;padding:12px;cursor:pointer}.florist-header{text-align:center;margin-top:20px}.florist-mini-label{text-align:center;font-size:10px;letter-spacing:1.5px;color:#a58b75}.florist-header h1{font-family:'Playfair Display',serif;font-style:italic;font-size:38px;color:#b97586;margin:15px 0 10px}.florist-header p{font-size:13px}.florist-preview{max-width:520px;margin:10px auto}#bouquetSVG{display:block;width:100%;height:auto;overflow:visible}#flowerGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.flower-option{display:flex;align-items:center;gap:10px;width:100%;min-height:75px;padding:10px;background:#fffaf0;border:1px solid #e3d0b8;border-radius:10px;color:#796052;text-align:left;cursor:pointer}.flower-option.selected{background:#f8dce0;border-color:#b97586}.flower-thumbnail{width:40px;height:55px;object-fit:contain;flex-shrink:0}.flower-info{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}.flower-name{font-size:13px;font-weight:700}.flower-meaning{font-size:10px;color:#b97586}.flower-status{color:#788563}.florist-label{font-size:13px;margin:25px 0 15px}#wrapColors{display:flex;justify-content:center;flex-wrap:wrap;gap:15px}.wrap-color{width:40px;height:40px;border-radius:50%;border:1px solid #b9a18a;color:#796052;cursor:pointer}.wrap-color.selected{border:2px solid #796052}#flowerCount{text-align:center;font-size:12px;margin:22px 0}.florist-button{display:block;width:100%;background:#d98b9c;color:#fffaf0;border:1px solid #b97586;border-radius:30px;padding:13px 20px;margin:12px 0;font:inherit;font-size:13px;font-weight:700;cursor:pointer}.florist-button:disabled{opacity:.45;cursor:not-allowed}.florist-secondary{display:block;width:100%}.receipt-paper{background:#fffaf0;border:1px dashed #b9a18a;padding:25px;margin:20px 0;text-align:center}.receipt-paper h2{font-size:25px;margin:12px 0}.receipt-order{color:#a58b75;font-size:10px;letter-spacing:1px}#receiptItems{border-block:1px dashed #b9a18a;padding:15px 0;margin:20px 0}.receipt-item,.receipt-total{display:flex;justify-content:space-between;gap:15px;font-size:12px;margin:12px 0}.receipt-item span:last-child{color:#b97586;text-align:right}.receipt-message{font-style:italic;font-size:12px;margin:25px 0}
-@media(max-width:600px){.flower-shop{width:135px;left:12px;bottom:5px}.flower-shop img{max-height:150px}.florist-container{padding:15px}.florist-header h1{font-size:30px}#flowerGrid{gap:7px}.flower-option{padding:7px;gap:5px;min-height:65px}.flower-thumbnail{width:28px;height:45px}.flower-name{font-size:11px}.flower-meaning{font-size:9px}.wrap-color{width:34px;height:34px}.receipt-paper{padding:15px}}
+
+/* ==========================================
+   IN FULL BLOOM — FLOWER SHOP
+========================================== */
+
+
+/* ==========================================
+   FLOWER SHOP EXTERIOR
+========================================== */
+
+.flower-shop {
+    position: absolute;
+
+    left: 25px;
+    right: auto;
+    bottom: 10px;
+
+    width: 200px;
+    max-height: 100%;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    color: #796052;
+
+    cursor: pointer;
+    z-index: 10;
+
+    transition: transform 0.3s ease;
+}
+
+.flower-shop img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+
+    object-fit: contain;
+}
+
+.flower-shop:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ==========================================
+   FLOWER SHOP SCREEN
+========================================== */
+
+#flowerShopScreen {
+    min-height: 100vh;
+
+    padding: 25px 15px;
+
+    color: #796052;
+    background: #fff4df;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            #efb4be25 50%,
+            transparent 50%
+        ),
+        linear-gradient(
+            #efb4be25 50%,
+            transparent 50%
+        );
+
+    background-size: 32px 32px;
+}
+
+#flowerShopScreen[hidden],
+#flowerShopScreen [hidden] {
+    display: none !important;
+}
+
+
+/* ==========================================
+   MAIN FLORIST CONTAINER
+========================================== */
+
+.florist-container {
+    max-width: 680px;
+
+    margin: auto;
+    padding: 25px;
+
+    background: #fff4df;
+
+    border: 2px dashed #b9a18a;
+    border-radius: 22px;
+
+    box-shadow: 0 5px 0 #79605215;
+}
+
+
+/* ==========================================
+   BACK BUTTON
+========================================== */
+
+.florist-back,
+.florist-secondary {
+    border: none;
+    background: transparent;
+
+    color: #796052;
+
+    font: inherit;
+    font-size: 12px;
+
+    padding: 12px;
+
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   FLOWER SHOP HEADER
+========================================== */
+
+.florist-header {
+    text-align: center;
+
+    margin-top: 20px;
+}
+
+.florist-mini-label {
+    text-align: center;
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+
+    color: #a58b75;
+}
+
+.florist-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 38px;
+
+    color: #b97586;
+
+    margin: 15px 0 10px;
+}
+
+.florist-header p {
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   BOUQUET PREVIEW
+========================================== */
+
+.florist-preview {
+    max-width: 520px;
+
+    margin: 10px auto;
+}
+
+#bouquetSVG {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    overflow: visible;
+}
+
+
+/* ==========================================
+   FLOWER SELECTION GRID
+========================================== */
+
+#flowerGrid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+
+/* ==========================================
+   INDIVIDUAL FLOWER BUTTON
+========================================== */
+
+.flower-option {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    width: 100%;
+    min-height: 75px;
+
+    padding: 10px;
+
+    background: #fffaf0;
+
+    border: 1px solid #e3d0b8;
+    border-radius: 10px;
+
+    color: #796052;
+
+    text-align: left;
+
+    cursor: pointer;
+}
+
+
+/* SELECTED FLOWER */
+
+.flower-option.selected {
+    background: #f8dce0;
+
+    border-color: #b97586;
+}
+
+
+/* FLOWER PNG THUMBNAIL */
+
+.flower-thumbnail {
+    width: 40px;
+    height: 55px;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+}
+
+
+/* FLOWER INFORMATION */
+
+.flower-info {
+    display: flex;
+    flex-direction: column;
+
+    gap: 3px;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.flower-name {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.flower-meaning {
+    font-size: 10px;
+
+    color: #b97586;
+}
+
+.flower-status {
+    color: #788563;
+}
+
+
+/* ==========================================
+   WRAPPING PAPER SELECTION
+========================================== */
+
+.florist-label {
+    font-size: 13px;
+
+    margin: 25px 0 15px;
+}
+
+#wrapColors {
+    display: flex;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+
+/* INDIVIDUAL COLOR BUTTON */
+
+.wrap-color {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+    border: 1px solid #b9a18a;
+
+    color: #796052;
+
+    cursor: pointer;
+}
+
+
+/* SELECTED WRAPPING COLOR */
+
+.wrap-color.selected {
+    border: 2px solid #796052;
+}
+
+
+/* ==========================================
+   FLOWER COUNTER
+========================================== */
+
+#flowerCount {
+    text-align: center;
+
+    font-size: 12px;
+
+    margin: 22px 0;
+}
+
+
+/* ==========================================
+   MAIN FLORIST BUTTON
+========================================== */
+
+.florist-button {
+    display: block;
+
+    width: 100%;
+
+    background: #d98b9c;
+    color: #fffaf0;
+
+    border: 1px solid #b97586;
+    border-radius: 30px;
+
+    padding: 13px 20px;
+    margin: 12px 0;
+
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.florist-button:disabled {
+    opacity: 0.45;
+
+    cursor: not-allowed;
+}
+
+
+/* SECONDARY BUTTON */
+
+.florist-secondary {
+    display: block;
+
+    width: 100%;
+}
+
+
+/* ==========================================
+   FLORIST RECEIPT
+========================================== */
+
+.receipt-paper {
+    background: #fffaf0;
+
+    border: 1px dashed #b9a18a;
+
+    padding: 25px;
+    margin: 20px 0;
+
+    text-align: center;
+}
+
+.receipt-paper h2 {
+    font-size: 25px;
+
+    margin: 12px 0;
+}
+
+.receipt-order {
+    color: #a58b75;
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* RECEIPT FLOWER LIST */
+
+#receiptItems {
+    border-top: 1px dashed #b9a18a;
+    border-bottom: 1px dashed #b9a18a;
+
+    padding: 15px 0;
+    margin: 20px 0;
+}
+
+.receipt-item,
+.receipt-total {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    font-size: 12px;
+
+    margin: 12px 0;
+}
+
+.receipt-item span:last-child {
+    color: #b97586;
+
+    text-align: right;
+}
+
+
+/* RECEIPT CLOSING MESSAGE */
+
+.receipt-message {
+    font-style: italic;
+    font-size: 12px;
+
+    margin: 25px 0;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   SCREENS SMALLER THAN 600PX
+========================================== */
+
+@media (max-width: 600px) {
+
+    /* FLOWER SHOP EXTERIOR */
+
+    .flower-shop {
+        width: 135px;
+
+        left: 12px;
+        bottom: 5px;
+    }
+
+    .flower-shop img {
+        max-height: 150px;
+    }
+
+
+    /* MAIN CONTAINER */
+
+    .florist-container {
+        padding: 15px;
+    }
+
+
+    /* HEADER */
+
+    .florist-header h1 {
+        font-size: 30px;
+    }
+
+
+    /* FLOWER SELECTION */
+
+    #flowerGrid {
+        gap: 7px;
+    }
+
+    .flower-option {
+        padding: 7px;
+
+        gap: 5px;
+
+        min-height: 65px;
+    }
+
+    .flower-thumbnail {
+        width: 28px;
+        height: 45px;
+    }
+
+    .flower-name {
+        font-size: 11px;
+    }
+
+    .flower-meaning {
+        font-size: 9px;
+    }
+
+
+    /* WRAPPING COLORS */
+
+    .wrap-color {
+        width: 34px;
+        height: 34px;
+    }
+
+
+    /* RECEIPT */
+
+    .receipt-paper {
+        padding: 15px;
+    }
+
+}
