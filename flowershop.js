@@ -317,7 +317,18 @@
 
         });
 
-        wrappingPaper.setAttribute("fill", selectedColor);
+const wrapImages = {
+    "#efb4be": "./wraps/wrap-pink.png",
+    "#e8d4ae": "./wraps/wrap-cream.png",
+    "#a5b58b": "./wraps/wrap-sage.png",
+    "#d5e5eb": "./wraps/wrap-blue.png",
+    "#d6cadf": "./wraps/wrap-lavender.png"
+};
+
+wrappingPaper.setAttribute(
+    "href",
+    wrapImages[selectedColor]
+);
 
         emptyText.style.display =
             selectedFlowers.length === 0 ? "" : "none";
