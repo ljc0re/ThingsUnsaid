@@ -409,13 +409,86 @@
 <text id="emptyBouquetText" x="160" y="75" text-anchor="middle" font-size="12" fill="#796052">Choose your flowers below</text>
 </svg></div>
 <div id="floristControls"><div id="flowerGrid"></div><h3 class="florist-label">Wrapping paper</h3><div id="wrapColors"></div><p id="flowerCount">0 / 10 flowers selected</p><button id="finishBouquet" class="florist-button" type="button" disabled>Wrap my bouquet ✿</button><button id="clearFlowers" class="florist-secondary" type="button">Clear flowers</button></div>
-<div id="floristReceipt" hidden><div class="receipt-paper"><div class="florist-mini-label">✿ IN FULL BLOOM ✿</div><h2>Florist Receipt</h2><p class="receipt-order">ORDER NO. 001 · FOR LJ</p><div id="receiptItems"></div><div class="receipt-total"><span>Total flowers</span><span id="receiptFlowerCount">0</span></div><div class="receipt-total"><strong>Total price</strong><strong>฿0.00</strong></div><p class="receipt-message">All good wishes are on the house.</p><div class="florist-mini-label">ARRANGED BY LJ · GROWN BY LJC0RE</div></div><button id="editBouquet" class="florist-button" type="button">Edit my bouquet</button><button id="newBouquet" class="florist-secondary" type="button">Arrange another bouquet</button></div>
-</div></section>
 
-<!-- JAVASCRIPT — IMPORTANT -->
+<!-- FLORIST RECEIPT -->
+
+<div id="floristReceipt" hidden>
+
+    <div class="receipt-paper">
+
+        <div class="florist-mini-label">
+            ✿ IN FULL BLOOM ✿
+        </div>
+
+        <h2>Florist Receipt</h2>
+
+        <p class="receipt-order">
+            ORDER NO. 001 · FOR LJ
+        </p>
+
+        <!-- FLOWER NAMES, MEANINGS & WISHES -->
+
+        <div id="receiptItems"></div>
+
+        <!-- TOTAL FLOWERS -->
+
+        <div class="receipt-total">
+
+            <span>Total flowers</span>
+
+            <span id="receiptFlowerCount">0</span>
+
+        </div>
+
+        <!-- TOTAL PRICE -->
+
+        <div class="receipt-total">
+
+            <strong>Total price</strong>
+
+            <strong>฿0.00</strong>
+
+        </div>
+
+        <!-- CLOSING MESSAGE -->
+
+        <p class="receipt-message">
+            Every flower carries a wish.
+            <br>
+            All good wishes are on the house.
+        </p>
+
+        <div class="florist-mini-label">
+            ARRANGED BY LJ · GROWN BY LJC0RE
+        </div>
+
+    </div>
+
+    <button
+        id="editBouquet"
+        class="florist-button"
+        type="button"
+    >
+        Edit my bouquet
+    </button>
+
+    <button
+        id="newBouquet"
+        class="florist-secondary"
+        type="button"
+    >
+        Arrange another bouquet
+    </button>
+
+</div>
+
+</div>
+</section>
+
+<!-- JAVASCRIPT -->
 
 <script src="./script.js?v=21"></script>
-<script src="./flowershop.js?v=9"></script>
+<script src="./flowershop.js?v=10"></script>
 
 </body>
 </html>
