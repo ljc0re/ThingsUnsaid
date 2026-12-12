@@ -327,7 +327,7 @@ function createFlowerImage(
     const group = document.createElementNS(SVG_NS, "g");
 
     const flowerHeight = width;
-    const stemTop = topY + flowerHeight * 0.;
+    const stemTop = topY + flowerHeight * 0.85;
 
     // All stems gather inside the wrapping paper
     const stemEndX = 160;
@@ -343,7 +343,7 @@ function createFlowerImage(
          ${stemEndX} ${stemEndY}`
     );
 
-    stem.setAttribute("stroke", "#78863");
+    stem.setAttribute("stroke", "#788563");
     stem.setAttribute("stroke-width", "3");
     stem.setAttribute("stroke-linecap", "round");
     stem.setAttribute("fill", "none");
