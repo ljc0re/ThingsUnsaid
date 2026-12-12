@@ -644,7 +644,7 @@ const wrapImages = {
 
 wrappingPaper.setAttribute(
     "href",
-    wrapImages[selectedr] || "./wraps/wrap-pink.png"
+    wrapImages[selectedColor]
 );
 
         emptyText.style.display =
