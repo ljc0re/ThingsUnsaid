@@ -1,0 +1,33 @@
+.flower-shop {
+    position: absolute;
+    left: 25px;
+    right: auto;
+    bottom: 10px;
+
+    width: 200px;
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    cursor: pointer;
+    z-index: 5;
+
+    transition: transform 0.3s ease;
+}
+
+.flower-shop img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.flower-shop:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+.flower-shop:active {
+    transform: scale(0.97);
+}
