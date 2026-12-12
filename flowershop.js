@@ -318,7 +318,7 @@
         });
 
 const wrapImages = {
-    "#efb4be": "./wraps/wrap-pink.png",
+    "#fff3f4": "./wraps/wrap-pink.png",
     "#e8d4ae": "./wraps/wrap-cream.png",
     "#a5b58b": "./wraps/wrap-sage.png",
     "#d5e5eb": "./wraps/wrap-blue.png",
