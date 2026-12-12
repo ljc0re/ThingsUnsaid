@@ -478,41 +478,6 @@ function renderBouquet() {
 
 }
 
-    // UPDATE WRAPPING PAPER
-
-    const currentWrap = colors.find(
-        item => item.color === selectedColor
-    );
-
-    if (currentWrap) {
-
-        wrappingPaper.setAttribute(
-            "href",
-            currentWrap.image
-        );
-
-    }
-
-    // EMPTY BOUQUET TEXT
-
-    emptyText.style.display =
-        selectedFlowers.length === 0 ? "" : "none";
-
-    // FLOWER COUNTER
-
-    flowerCount.textContent =
-        selectedFlowers.length +
-        " / " +
-        flowers.length +
-        " flowers selected";
-
-    // ENABLE / DISABLE BUTTON
-
-    finishButton.disabled =
-        selectedFlowers.length === 0;
-
-}
-
     // ==================================
     // WRAPPING PAPER COLORS
     // ==================================
