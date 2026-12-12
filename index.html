@@ -287,15 +287,34 @@
 
         <div class="bottom-grass">
 
-    <button
-        class="flower-shop"
-        id="openFlowerShop"
-        type="button"
-        aria-label="Enter the flower shop"
+    
+<button
+    class="flower-shop"
+    id="openFlowerShop"
+    type="button"
+    aria-label="Enter the flower shop"
+>
+    <img
+        src="./flowershop.png"
+        alt="Flower shop"
+        onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
     >
-        <img src="./flowershop.png" alt="Flower shop" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
-        <span hidden>💐 In Full Bloom — Enter shop</span>
-    </button>
+
+    <span hidden>💐 Enter shop</span>
+
+    <!-- FLOWER SHOP ANNOTATION -->
+
+    <span class="shop-annotation">
+
+        <strong>The florist is open! ✿</strong>
+
+        <small>Tap to arrange your bouquet.</small>
+
+        <span class="shop-arrow" aria-hidden="true">↙</span>
+
+    </span>
+
+</button>
 
 </div>
 </div>
