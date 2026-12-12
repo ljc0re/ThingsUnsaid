@@ -79,27 +79,27 @@
         {
             name: "Pink",
             color: "#fff3f4",
-            image: "./wraps/wrap-pink"
+            image: "./wraps/wrap-pink.png"
         },
         {
             name: "Cream",
             color: "#e8d4ae",
-            image: "./wraps/wrap-cream"
+            image: "./wraps/wrap-cream.png"
         },
         {
             name: "Sage",
             color: "#a5b58b",
-            image: "./wraps/wrap-sage"
+            image: "./wraps/wrap-sage.png"
         },
         {
             name: "Blue",
             color: "#d5e5eb",
-            image: "./wraps/wrap-blue"
+            image: "./wraps/wrap-blue.png"
         },
         {
             name: "Lavender",
             color: "#f4e6ff",
-            image: "./wraps/wrap-lavender"
+            image: "./wraps/wrap-lavender.png"
         }
     ];
 
