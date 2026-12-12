@@ -12,7 +12,7 @@
             name: "Yellow Rose",
             meaning: "Friendship",
             wish: "ทุกช่วงเวลาการเติบโตของแอลเจจะรายล้อมไปด้วยมิตรภาพที่ดีและผู้คนที่จริงใจน้า",
-            image: "./flowers/yellow-rose"
+            image: "./flowers/yellow-rose.png"
         },
         {
             name: "Alstroemeria",
@@ -30,43 +30,43 @@
             name: "White Tulip",
             meaning: "New beginnings",
             wish: "หวังว่าทุกการเริ่มต้นใหม่จะเป็นโอกาสในการค้นพบเรื่องราวที่ดีกว่าเดิมสิบเท่า",
-            image: "./flowers/white-tulip"
+            image: "./flowers/white-tulip.png"
         },
         {
             name: "Sunflower",
             meaning: "Confidence",
             wish: "อย่าลืมว่าแสงสว่างในตัวหนูเองมีคุณค่าถึงวันนั้นจะเป็นวันที่ท้องฟ้าไม่สดใส",
-            image: "./flowers/sunflower"
+            image: "./flowers/sunflower.png"
         },
         {
             name: "Hydrangea",
             meaning: "Gratitude",
             wish: "ขอบคุณสำหรับทุกความตั้งใจ และความสุขที่แอลเจได้แบ่งปันให้กับคนมากมาย",
-            image: "./flowers/hydrangea"
+            image: "./flowers/hydrangea.png"
         },
         {
             name: "Pink Carnation",
             meaning: "Thoughtfulness",
             wish: "ขอให้แอลเจได้รับความใส่ใจแม้ในรายละเอียดเล็ก ๆ ที่คนอาจมองข้ามไป",
-            image: "./flowers/pink-carnation"
+            image: "./flowers/pink-carnation.png"
         },
         {
             name: "Gerbera",
             meaning: "Joy",
             wish: "ความสุขจะเกิดขึ้นได้จากเรื่องธรรมดา และขอให้แอลเจมีเหตุผลที่จะทำให้ยิ้มได้ในทุก ๆ วัน",
-            image: "./flowers/gerbera"
+            image: "./flowers/gerbera.png"
         },
         {
             name: "Daisy",
             meaning: "Honesty",
             wish: "ขอให้แอลเจเติบโตอย่างเป็นตัวเองโดยไม่ต้องเปลี่ยนแปลงตัวตนเพื่อให้ตรงกับความคาดหวังของใครนะลูก",
-            image: "./flowers/daisy"
+            image: "./flowers/daisy.png"
         },
         {
             name: "Baby Blue",
             meaning: "Peace",
             wish: "ท่ามกลางความวุ่นวายของโลกใบนี้ แอลเจจะยังมีพื้นที่ที่สามารถพักและใช้ชีวิตในแบบของตัวเองได้เสมอ",
-            image: "./flowers/baby-blue"
+            image: "./flowers/baby-blue.png"
         }
     ];
 
