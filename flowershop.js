@@ -21,7 +21,7 @@
     ];
 
     const colors = [
-        { name: "Pink", color: "#efb4be" },
+        { name: "Pink", color: "fff3f4" },
         { name: "Cream", color: "#e8d4ae" },
         { name: "Sage", color: "#a5b58b" },
         { name: "Blue", color: "#d5e5eb" },
