@@ -425,14 +425,14 @@ function renderBouquet() {
         const offset =
             index - (frontFlowers.length - 1) / 2;
 
-        const spacing = 32;
+        const spacing = 30;
 
-        const x = 160 + offset * spacing;
-        const y = 38 + Math.pow(Math.abs(offset), 2) * 4;
+const x = 160 + offset * spacing;
+const y = 28 + Math.pow(Math.abs(offset), 2) * 3;
 
-        const width = 54;
-        const height = 150;
-        const rotation = offset * 6;
+const width = 58;
+const height = 150;
+const rotation = offset * 4;
 
         frontRow.appendChild(
             createFlowerImage(
