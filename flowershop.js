@@ -374,171 +374,118 @@ function createFlowerImage(
     // BOUQUET ARRANGEMENT
     // ==================================
 
-    function renderBouquet() {
 
-        
-/* BACK ROW */
+function renderBouquet() {
 
-backFlowers.forEach((flowerIndex, index) => {
+    // CLEAR PREVIOUS FLOWERS
 
-    const offset = index - (backFlowers.length - 1) / 2;
+    backRow.innerHTML = "";
+    frontRow.innerHTML = "";
 
-    const spacing = backFlowers.length > 3 ? 36 : 45;
+    // DIVIDE FLOWERS INTO TWO ROWS
 
-    const x = 160 + offset * spacing;
-    const y = 8 + Math.abs(offset) * 9;
-
-    const width = 65;
-    const height = 185;
-    const rotation = offset * 7;
-
-    backRow.appendChild(
-        createFlowerImage(
-            flowerIndex,
-            x,
-            y,
-            width,
-            height,
-            rotation
-        )
+    const backFlowers = selectedFlowers.filter(
+        (_, index) => index % 2 === 0
     );
-});
 
-
-/* FRONT ROW */
-
-frontFlowers.forEach((flowerIndex, index) => {
-
-    const offset = index - (frontFlowers.length - 1) / 2;
-
-    const spacing = frontFlowers.length > 3 ? 32 : 40;
-
-    const x = 160 + offset * spacing;
-    const y = 22 + Math.abs(offset) * 5;
-
-    const width = 65;
-    const height = 150;
-    const rotation = offset * 5;
-
-    frontRow.appendChild(
-        createFlowerImage(
-            flowerIndex,
-            x,
-            y,
-            width,
-            height,
-            rotation
-        )
+    const frontFlowers = selectedFlowers.filter(
+        (_, index) => index % 2 === 1
     );
-});
 
-        const backFlowers = selectedFlowers.filter(
-            (_, index) => index % 2 === 0
+    // BACK ROW
+
+    backFlowers.forEach((flowerIndex, index) => {
+
+        const offset =
+            index - (backFlowers.length - 1) / 2;
+
+        const spacing =
+            backFlowers.length > 3 ? 36 : 45;
+
+        const x = 160 + offset * spacing;
+        const y = 8 + Math.abs(offset) * 9;
+
+        const width = 65;
+        const height = 185;
+        const rotation = offset * 7;
+
+        backRow.appendChild(
+            createFlowerImage(
+                flowerIndex,
+                x,
+                y,
+                width,
+                height,
+                rotation
+            )
         );
 
-        const frontFlowers = selectedFlowers.filter(
-            (_, index) => index % 2 === 1
+    });
+
+    // FRONT ROW
+
+    frontFlowers.forEach((flowerIndex, index) => {
+
+        const offset =
+            index - (frontFlowers.length - 1) / 2;
+
+        const spacing =
+            frontFlowers.length > 3 ? 32 : 40;
+
+        const x = 160 + offset * spacing;
+        const y = 22 + Math.abs(offset) * 5;
+
+        const width = 65;
+        const height = 150;
+        const rotation = offset * 5;
+
+        frontRow.appendChild(
+            createFlowerImage(
+                flowerIndex,
+                x,
+                y,
+                width,
+                height,
+                rotation
+            )
         );
 
+    });
 
-        // BACK ROW
+    // UPDATE WRAPPING PAPER
 
-        backFlowers.forEach((flowerIndex, index) => {
+    const currentWrap = colors.find(
+        item => item.color === selectedColor
+    );
 
-            const offset =
-                index - (backFlowers.length - 1) / 2;
+    if (currentWrap) {
 
-            const x = 160 + offset * 38;
-
-            const y = 10 + Math.abs(offset) * 5;
-
-            const width = 65;
-            const height = 185;
-
-            const rotation = offset * 5;
-
-            backRow.appendChild(
-                createFlowerImage(
-                    flowerIndex,
-                    x,
-                    y,
-                    width,
-                    height,
-                    rotation
-                )
-            );
-
-        });
-
-
-        // FRONT ROW
-
-        frontFlowers.forEach((flowerIndex, index) => {
-
-            const offset =
-                index - (frontFlowers.length - 1) / 2;
-
-            const x = 160 + offset * 35;
-
-            const y = 55 + Math.abs(offset) * 3;
-
-            const width = 70;
-            const height = 140;
-
-            const rotation = offset * 4;
-
-            frontRow.appendChild(
-                createFlowerImage(
-                    flowerIndex,
-                    x,
-                    y,
-                    width,
-                    height,
-                    rotation
-                )
-            );
-
-        });
-
-
-        // UPDATE WRAPPING PAPER
-
-        const currentWrap = colors.find(
-            item => item.color === selectedColor
+        wrappingPaper.setAttribute(
+            "href",
+            currentWrap.image
         );
-
-        if (currentWrap) {
-
-            wrappingPaper.setAttribute(
-                "href",
-                currentWrap.image
-            );
-
-        }
-
-
-        // EMPTY BOUQUET TEXT
-
-        emptyText.style.display =
-            selectedFlowers.length === 0 ? "" : "none";
-
-
-        // FLOWER COUNTER
-
-        flowerCount.textContent =
-            selectedFlowers.length +
-            " / " +
-            flowers.length +
-            " flowers selected";
-
-
-        // ENABLE / DISABLE BUTTON
-
-        finishButton.disabled =
-            selectedFlowers.length === 0;
 
     }
 
+    // EMPTY BOUQUET TEXT
+
+    emptyText.style.display =
+        selectedFlowers.length === 0 ? "" : "none";
+
+    // FLOWER COUNTER
+
+    flowerCount.textContent =
+        selectedFlowers.length +
+        " / " +
+        flowers.length +
+        " flowers selected";
+
+    // ENABLE / DISABLE BUTTON
+
+    finishButton.disabled =
+        selectedFlowers.length === 0;
+
+}
 
     // ==================================
     // WRAPPING PAPER COLORS
