@@ -590,3 +590,33 @@
     }
 
 }
+/* BOUQUET DISPLAY BACKGROUND */
+
+.florist-preview {
+    background: radial-gradient(
+        ellipse at center,
+        #c5b7ae 0%,
+        #b5a49b 100%
+    );
+
+    border: 1px dashed #947f72;
+    border-radius: 18px;
+
+    padding: 15px;
+    margin: 25px auto;
+}
+
+/* WRAPPING PAPER SHADOW */
+
+#wrappingPaper {
+    filter: drop-shadow(
+        0px 4px 4px rgba(75, 55, 45, 0.25)
+    );
+}
+
+/* PREVIEW INSTRUCTION */
+
+#emptyBouquetText {
+    fill: #59483f;
+    font-size: 11px;
+}
