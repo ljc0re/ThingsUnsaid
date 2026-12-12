@@ -7,25 +7,35 @@
 
     "use strict";
 
-    const flowers = [
-        { name: "Yellow Rose", meaning: "Friendship", image: "./flowers/yellow-rose.png" },
-        { name: "Alstroemeria", meaning: "Support", image: "./flowers/alstroemeria.png" },
-        { name: "White Lily", meaning: "Sincerity", image: "./flowers/white-lily.png" },
-        { name: "White Tulip", meaning: "New beginnings", image: "./flowers/white-tulip.png" },
-        { name: "Sunflower", meaning: "Confidence", image: "./flowers/sunflower.png" },
-        { name: "Hydrangea", meaning: "Gratitude", image: "./flowers/hydrangea.png" },
-        { name: "Pink Carnation", meaning: "Thoughtfulness", image: "./flowers/pink-carnation.png" },
-        { name: "Gerbera", meaning: "Joy", image: "./flowers/gerbera.png" },
-        { name: "Daisy", meaning: "Honesty", image: "./flowers/daisy.png" },
-        { name: "Baby Blue", meaning: "Peace", image: "./flowers/baby-blue.png" }
-    ];
+const colors = [
+    {
+        name: "Pink",
+        color: "#fff3f4"
+    },
+    {
+        name: "Cream",
+        color: "#e8d4ae"
+    },
+    {
+        name: "Sage",
+        color: "#a5b58b"
+    },
+    {
+        name: "Blue",
+        color: "#d5e5eb"
+    },
+    {
+        name: "Lavender",
+        color: "#f4e6ff"
+    }
+];
 
     const colors = [
         { name: "Pink", color: "fff3f4" },
         { name: "Cream", color: "#e8d4ae" },
         { name: "Sage", color: "#a5b58b" },
         { name: "Blue", color: "#d5e5eb" },
-        { name: "Lavender", color: "#d6cadf" }
+        { name: "Lavender", color: "#f4e6ff" }
     ];
 
     // ==================================
@@ -322,12 +332,12 @@ const wrapImages = {
     "#e8d4ae": "./wraps/wrap-cream.png",
     "#a5b58b": "./wraps/wrap-sage.png",
     "#d5e5eb": "./wraps/wrap-blue.png",
-    "#d6cadf": "./wraps/wrap-lavender.png"
+    "#f4e6ff": "./wraps/wrap-lavender.png"
 };
 
 wrappingPaper.setAttribute(
     "href",
-    wrapImages[selectedColor]
+    wrapImages[selectedColor] || "./wraps/wrap-pink.png"
 );
 
         emptyText.style.display =
