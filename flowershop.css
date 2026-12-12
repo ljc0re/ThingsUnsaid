@@ -507,3 +507,86 @@
     }
 
 }
+
+/* ==========================================
+   FLORIST RECEIPT — FLOWER WISHES
+========================================== */
+
+.receipt-flower {
+    padding: 18px 0;
+
+    text-align: left;
+
+    border-bottom: 1px dashed #e3d0b8;
+}
+
+.receipt-flower:last-child {
+    border-bottom: none;
+}
+
+.receipt-flower-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 10px;
+}
+
+.receipt-flower-name {
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #796052;
+}
+
+.receipt-flower-meaning {
+    font-size: 11px;
+    font-style: italic;
+
+    color: #b97586;
+}
+
+.receipt-flower-wish {
+    font-family: 'Noto Sans Thai', sans-serif;
+
+    font-size: 13px;
+    font-weight: 400;
+
+    color: #796052;
+
+    line-height: 1.9;
+
+    margin: 8px 0 0;
+
+    text-align: left;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .receipt-flower {
+        padding: 15px 0;
+    }
+
+    .receipt-flower-name {
+        font-size: 12px;
+    }
+
+    .receipt-flower-meaning {
+        font-size: 10px;
+    }
+
+    .receipt-flower-wish {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+}
