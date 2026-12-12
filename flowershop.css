@@ -31,3 +31,15 @@
 .flower-shop:active {
     transform: scale(0.97);
 }
+/* ======================================
+   MOBILE
+======================================= */
+
+@media (max-width: 600px) {
+
+       .flower-shop {
+        width: 135px;
+        left: 12px;
+        right: auto;
+        bottom: 5px;
+    }
