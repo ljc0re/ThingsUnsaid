@@ -397,10 +397,15 @@
 <div class="florist-preview"><svg id="bouquetSVG" viewBox="0 0 320 235" xmlns="http://www.w3.org/2000/svg">
 <ellipse cx="160" cy="218" rx="70" ry="7" fill="#796052" opacity=".1"/>
 <g id="backFlowerRow"></g><g id="frontFlowerRow"></g>
-<path id="wrappingPaper" d="M65 105 L160 133 L255 105 L179 209 L141 209 Z" fill="#d6cadf" stroke="#b9a18a"/>
-<path d="M65 105 L179 209 L141 209 Z" fill="#fffaf0" opacity=".35"/>
-<path d="M160 175 Q110 146 126 175 Q135 189 160 175 Q210 146 194 175 Q185 189 160 175" fill="#b97586"/>
-<path d="M160 175 L143 202 M160 175 L177 201" stroke="#b97586" stroke-width="5" fill="none"/>
+    <image
+    id="wrappingPaper"
+    href="./wraps/wrap-lavender.png"
+    x="60"
+    y="65"
+    width="200"
+    height="150"
+    preserveAspectRatio="xMidYMid meet"
+/>
 <text id="emptyBouquetText" x="160" y="75" text-anchor="middle" font-size="12" fill="#796052">Choose your flowers below</text>
 </svg></div>
 <div id="floristControls"><div id="flowerGrid"></div><h3 class="florist-label">Wrapping paper</h3><div id="wrapColors"></div><p id="flowerCount">0 / 10 flowers selected</p><button id="finishBouquet" class="florist-button" type="button" disabled>Wrap my bouquet ✿</button><button id="clearFlowers" class="florist-secondary" type="button">Clear flowers</button></div>
