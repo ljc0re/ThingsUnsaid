@@ -2032,3 +2032,16 @@ h2 {
     width: 100%;
     margin-bottom: 25px;
 }
+.truck-landscape .bottom-grass {
+    position: relative !important;
+    width: 100% !important;
+    height: 220px !important;
+    background: #c6cba9 !important;
+    overflow: hidden;
+}
+
+@media (max-width: 600px) {
+    .truck-landscape .bottom-grass {
+        height: 160px !important;
+    }
+}
