@@ -394,32 +394,66 @@
 <div class="florist-container">
 <button id="backToGarden" class="florist-back" type="button">← Back to the garden</button>
 <header class="florist-header"><div class="florist-mini-label">STRAWBERRY VILLAGE · FLORIST NO. 01</div><h1>In Full Bloom</h1><p>May you bloom in your own time.</p></header>
-<div class="florist-preview"><svg id="bouquetSVG" viewBox="0 0 320 235" xmlns="http://www.w3.org/2000/svg">
-<ellipse cx="160" cy="218" rx="70" ry="7" fill="#796052" opacity=".1"/>
-<g id="backFlowerRow"></g>
 
-<image
-    id="wrappingPaper"
-    href="./wraps/wrap-pink.png"
-    x="60"
-    y="65"
-    width="200"
-    height="150"
-    preserveAspectRatio="xMidYMid meet"
-/>
+<div class="florist-preview">
 
-<g id="frontFlowerRow"></g>
-    <image
-    id="wrappingPaper"
-    href="./wraps/wrap-pink.png"
-    x="60"
-    y="65"
-    width="200"
-    height="150"
-    preserveAspectRatio="xMidYMid meet"
-/>
-<text id="emptyBouquetText" x="160" y="40" text-anchor="middle" font-size="12" fill="#796052">Choose your flowers below</text>
-</svg></div>
+    <svg
+        id="bouquetSVG"
+        viewBox="0 0 320 235"
+        xmlns="http://www.w3.org/2000/svg"
+    >
+
+        <!-- GROUND SHADOW -->
+
+        <ellipse
+            cx="160"
+            cy="218"
+            rx="70"
+            ry="7"
+            fill="#796052"
+            opacity=".1"
+        />
+
+        <!-- STEMS -->
+
+        <g id="stemLayer"></g>
+
+        <!-- BACK FLOWERS -->
+
+        <g id="backFlowerRow"></g>
+
+        <!-- WRAPPING PAPER -->
+
+        <image
+            id="wrappingPaper"
+            href="./wraps/wrap-pink.png"
+            x="60"
+            y="65"
+            width="200"
+            height="150"
+            preserveAspectRatio="xMidYMid meet"
+        />
+
+        <!-- FRONT FLOWERS -->
+
+        <g id="frontFlowerRow"></g>
+
+        <!-- INSTRUCTION -->
+
+        <text
+            id="emptyBouquetText"
+            x="160"
+            y="40"
+            text-anchor="middle"
+            font-size="12"
+            fill="#796052"
+        >
+            Choose your flowers below
+        </text>
+
+    </svg>
+
+</div>
 <div id="floristControls"><div id="flowerGrid"></div><h3 class="florist-label">Wrapping paper</h3><div id="wrapColors"></div><p id="flowerCount">0 / 10 flowers selected</p><button id="finishBouquet" class="florist-button" type="button" disabled>Wrap my bouquet ✿</button><button id="clearFlowers" class="florist-secondary" type="button">Clear flowers</button></div>
 
 <!-- FLORIST RECEIPT -->
