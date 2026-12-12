@@ -348,7 +348,7 @@ function createFlowerImage(
     stem.setAttribute("stroke-linecap", "round");
     stem.setAttribute("fill", "none");
 
-    group.appendChild(stem);
+    document.getElementById("stemLayer").appendChild(stem);
 
     // FLOWER HEAD
     const image = document.createElementNS(SVG_NS, "image");
@@ -377,6 +377,8 @@ function createFlowerImage(
 
 
 function renderBouquet() {
+
+    document.getElementById("stemLayer").innerHTML = "";
 
     backRow.innerHTML = "";
     frontRow.innerHTML = "";
