@@ -88,12 +88,12 @@
         },
         {
             name: "Sage",
-            color: "#a5b58b",
+            color: "#ab8b",
             image: "./wraps/wrap-sage.png"
         },
         {
             name: "Blue",
-            color: "#d5e5eb",
+            color: "#deeb",
             image: "./wraps/wrap-blue.png"
         },
         {
@@ -327,7 +327,7 @@ function createFlowerImage(
     const group = document.createElementNS(SVG_NS, "g");
 
     const flowerHeight = width;
-    const stemTop = topY + flowerHeight * 0.5;
+    const stemTop = topY + flowerHeight * 0.;
 
     // All stems gather inside the wrapping paper
     const stemEndX = 160;
@@ -339,11 +339,11 @@ function createFlowerImage(
     stem.setAttribute(
         "d",
         `M ${centerX} ${stemTop}
-         Q ${centerX} ${stemTop + 45}
+         Q ${centerX} ${stemTop + 4}
          ${stemEndX} ${stemEndY}`
     );
 
-    stem.setAttribute("stroke", "#788563");
+    stem.setAttribute("stroke", "#78863");
     stem.setAttribute("stroke-width", "3");
     stem.setAttribute("stroke-linecap", "round");
     stem.setAttribute("fill", "none");
@@ -400,10 +400,10 @@ function renderBouquet() {
             index - (backFlowers.length - 1) / 2;
 
         const spacing =
-            backFlowers.length > 3 ? 36 : 45;
+            backFlowers.length > 3 ? 36 : 4;
 
         const x = 160 + offset * spacing;
-        const y = 5 + Math.abs(offset) * 9;
+        const y = 3 + Math.abs(offset) * 9;
 
         const width = 65;
         const height = 185;
@@ -433,7 +433,7 @@ function renderBouquet() {
             frontFlowers.length > 3 ? 32 : 40;
 
         const x = 160 + offset * spacing;
-        const y = 25 + Math.abs(offset) * 5;
+        const y = 20 + Math.abs(offset) * 5;
 
         const width = 65;
         const height = 150;
