@@ -764,34 +764,42 @@ wrappingPaper.setAttribute(
     // FLORIST RECEIPT
     // ==================================
 
-    function generateReceipt() {
 
-        receiptItems.innerHTML = "";
+function generateReceipt() {
 
-        selectedFlowers.forEach(index => {
+    receiptItems.innerHTML = "";
 
-            const flower = flowers[index];
+    selectedFlowers.forEach(index => {
 
-            const item = document.createElement("div");
+        const flower = flowers[index];
 
-            item.className = "receipt-item";
+        const item = document.createElement("div");
 
-            const name = document.createElement("span");
-            const meaning = document.createElement("span");
+        item.className = "receipt-flower";
 
-            name.textContent = flower.name;
-            meaning.textContent = flower.meaning;
+        item.innerHTML = `
+            <div class="receipt-flower-header">
+                <span class="receipt-flower-name">
+                    ${flower.name}
+                </span>
 
-            item.appendChild(name);
-            item.appendChild(meaning);
+                <span class="receipt-flower-meaning">
+                    ${flower.meaning}
+                </span>
+            </div>
 
-            receiptItems.appendChild(item);
+            <p class="receipt-flower-wish">
+                ${flower.wish || ""}
+            </p>
+        `;
 
-        });
+        receiptItems.appendChild(item);
 
-        receiptCount.textContent = selectedFlowers.length;
+    });
 
-    }
+    receiptCount.textContent = selectedFlowers.length;
+
+}
 
     // ==================================
     // WRAP MY BOUQUET
