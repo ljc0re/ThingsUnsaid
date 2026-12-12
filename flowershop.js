@@ -414,7 +414,7 @@ frontFlowers.forEach((flowerIndex, index) => {
     const spacing = frontFlowers.length > 3 ? 32 : 40;
 
     const x = 160 + offset * spacing;
-    const y = 32 + Math.abs(offset) * 5;
+    const y = 22 + Math.abs(offset) * 5;
 
     const width = 65;
     const height = 150;
