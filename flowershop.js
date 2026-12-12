@@ -375,14 +375,11 @@ function createFlowerImage(
     // ==================================
 
 
-function renderBouquet() {
 
-    // CLEAR PREVIOUS FLOWERS
+function renderBouquet() {
 
     backRow.innerHTML = "";
     frontRow.innerHTML = "";
-
-    // DIVIDE FLOWERS INTO TWO ROWS
 
     const backFlowers = selectedFlowers.filter(
         (_, index) => index % 2 === 0
@@ -399,15 +396,14 @@ function renderBouquet() {
         const offset =
             index - (backFlowers.length - 1) / 2;
 
-        const spacing =
-            backFlowers.length > 3 ? 36 : 4;
+        const spacing = 35;
 
         const x = 160 + offset * spacing;
-        const y = 3 + Math.abs(offset) * 9;
+        const y = 5 + Math.pow(Math.abs(offset), 2) * 7;
 
-        const width = 65;
+        const width = 58;
         const height = 185;
-        const rotation = offset * 7;
+        const rotation = offset * 8;
 
         backRow.appendChild(
             createFlowerImage(
@@ -429,15 +425,14 @@ function renderBouquet() {
         const offset =
             index - (frontFlowers.length - 1) / 2;
 
-        const spacing =
-            frontFlowers.length > 3 ? 32 : 40;
+        const spacing = 32;
 
         const x = 160 + offset * spacing;
-        const y = 20 + Math.abs(offset) * 5;
+        const y = 38 + Math.pow(Math.abs(offset), 2) * 4;
 
-        const width = 65;
+        const width = 54;
         const height = 150;
-        const rotation = offset * 5;
+        const rotation = offset * 6;
 
         frontRow.appendChild(
             createFlowerImage(
@@ -451,6 +446,37 @@ function renderBouquet() {
         );
 
     });
+
+    // WRAPPING PAPER
+
+    const currentWrap = colors.find(
+        item => item.color === selectedColor
+    );
+
+    if (currentWrap) {
+        wrappingPaper.setAttribute(
+            "href",
+            currentWrap.image
+        );
+    }
+
+    // EMPTY TEXT
+
+    emptyText.style.display =
+        selectedFlowers.length === 0 ? "" : "none";
+
+    // COUNTER
+
+    flowerCount.textContent =
+        selectedFlowers.length +
+        " / " +
+        flowers.length +
+        " flowers selected";
+
+    finishButton.disabled =
+        selectedFlowers.length === 0;
+
+}
 
     // UPDATE WRAPPING PAPER
 
