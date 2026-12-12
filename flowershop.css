@@ -620,3 +620,6 @@
     fill: #59483f;
     font-size: 11px;
 }
+#frontFlowerRow {
+    clip-path: inset(0 0 65% 0);
+}
