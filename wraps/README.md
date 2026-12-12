@@ -1,1 +1,0 @@
-Bouquet wrapping images
