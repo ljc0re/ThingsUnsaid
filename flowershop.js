@@ -376,8 +376,61 @@ function createFlowerImage(
 
     function renderBouquet() {
 
-        backRow.innerHTML = "";
-        frontRow.innerHTML = "";
+        
+/* BACK ROW */
+
+backFlowers.forEach((flowerIndex, index) => {
+
+    const offset = index - (backFlowers.length - 1) / 2;
+
+    const spacing = backFlowers.length > 3 ? 36 : 45;
+
+    const x = 160 + offset * spacing;
+    const y = 8 + Math.abs(offset) * 9;
+
+    const width = 65;
+    const height = 185;
+    const rotation = offset * 7;
+
+    backRow.appendChild(
+        createFlowerImage(
+            flowerIndex,
+            x,
+            y,
+            width,
+            height,
+            rotation
+        )
+    );
+});
+
+
+/* FRONT ROW */
+
+frontFlowers.forEach((flowerIndex, index) => {
+
+    const offset = index - (frontFlowers.length - 1) / 2;
+
+    const spacing = frontFlowers.length > 3 ? 32 : 40;
+
+    const x = 160 + offset * spacing;
+    const y = 32 + Math.abs(offset) * 5;
+
+    const width = 65;
+    const height = 150;
+    const rotation = offset * 5;
+
+    frontRow.appendChild(
+        createFlowerImage(
+            flowerIndex,
+            x,
+            y,
+            width,
+            height,
+            rotation
+        )
+    );
+});
 
         const backFlowers = selectedFlowers.filter(
             (_, index) => index % 2 === 0
