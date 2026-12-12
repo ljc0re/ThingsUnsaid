@@ -8,16 +8,16 @@
     "use strict";
 
 const flowers = [
-    { name: "Yellow Rose", meaning: "Friendship : ขอให้ทุกช่วงเวลาของการเติบโต รายล้อมไปด้วยมิตรภาพที่ดีและผู้คนที่จริงใจกับแอลเจ", image: "./flowers/yellow-rose.png" },
-    { name: "Alstroemeria", meaning: "Support : ขอให้ทุกเส้นทางที่แอลเจเลือกเดิน มีกำลังใจและแรงสนับสนุนที่ดีอยู่เสมอ", image: "./flowers/alstroemeria.png" },
-    { name: "White Lily", meaning: "Sincerity : ขอให้ความจริงใจที่แอลเจมอบให้โลกใบนี้ ย้อนกลับมาหาแอลเจในรูปแบบของสิ่งดี ๆ", image: "./flowers/white-lily.png" },
-    { name: "White Tulip", meaning: "New beginnings : ขอให้ทุกการเริ่มต้นใหม่เป็นโอกาสในการค้นพบเรื่องราวที่งดงามกว่าเดิม", image: "./flowers/white-tulip.png" },
-    { name: "Sunflower", meaning: "Confidence : ขอให้แอลเจไม่ลืมว่าแสงสว่างในตัวเองมีคุณค่า แม้ในวันที่ท้องฟ้าไม่สดใส", image: "./flowers/sunflower.png" },
-    { name: "Hydrangea", meaning: "Gratitude : ขอบคุณสำหรับทุกความตั้งใจ และความสุขที่แอลเจได้แบ่งปันให้กับผู้คนมากมาย", image: "./flowers/hydrangea.png" },
-    { name: "Pink Carnation", meaning: "Thoughtfulness : ขอให้แอลเจได้รับความใส่ใจที่อ่อนโยน แม้ในรายละเอียดเล็ก ๆ ที่บางคนอาจมองข้าม", image: "./flowers/pink-carnation.png" },
-    { name: "Gerbera", meaning: "Joy : ขอให้ความสุขเกิดขึ้นได้จากเรื่องธรรมดา และขอให้แอลเจมีเหตุผลที่จะยิ้มได้ในทุก ๆ วัน", image: "./flowers/gerbera.png" },
-    { name: "Daisy", meaning: "Honesty : ขอให้หนูเติบโตอย่างเป็นตัวเอง โดยไม่ต้องเปลี่ยนแปลงตัวตนเพื่อให้ตรงกับความคาดหวังของใคร", image: "./flowers/daisy.png" },
-    { name: "Baby Blue", meaning: "Peace : ขอให้ท่ามกลางความวุ่นวายของโลก หนูยังมีพื้นที่ที่สามารถพักใจและใช้ชีวิตในจังหวะของตัวเองได้เสมอ", image: "./flowers/baby-blue.png" }
+    { name: "Yellow Rose", meaning: "Friendship", image: "./flowers/yellow-rose.png" },
+    { name: "Alstroemeria", meaning: "Support", image: "./flowers/alstroemeria.png" },
+    { name: "White Lily", meaning: "Sincerity", image: "./flowers/white-lily.png" },
+    { name: "White Tulip", meaning: "New beginnings", image: "./flowers/white-tulip.png" },
+    { name: "Sunflower", meaning: "Confidence", image: "./flowers/sunflower.png" },
+    { name: "Hydrangea", meaning: "Gratitude", image: "./flowers/hydrangea.png" },
+    { name: "Pink Carnation", meaning: "Thoughtfulness", image: "./flowers/pink-carnation.png" },
+    { name: "Gerbera", meaning: "Joy", image: "./flowers/gerbera.png" },
+    { name: "Daisy", meaning: "Honesty", image: "./flowers/daisy.png" },
+    { name: "Baby Blue", meaning: "Peace", image: "./flowers/baby-blue.png" }
 ];
 
 const colors = [
