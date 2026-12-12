@@ -314,47 +314,76 @@
     // CREATE FLOWER PNG
     // ==================================
 
-    function createFlowerImage(
-        flowerIndex,
-        centerX,
-        topY,
-        width,
-        height,
-        rotation
-    ) {
 
-        const image = document.createElementNS(
-            SVG_NS,
-            "image"
-        );
+function createFlowerImage(
+    flowerIndex,
+    centerX,
+    topY,
+    width,
+    height,
+    rotation
+) {
+    const group = document.createElementNS(SVG_NS, "g");
 
-        image.setAttribute(
-            "href",
-            flowers[flowerIndex].image
-        );
+    const flowerHeight = width;
+    const stemTop = topY + flowerHeight * 0.5;
+    const stemBottom = topY + height;
 
-        image.setAttribute(
-            "x",
-            centerX - width / 2
-        );
+    // GREEN STEM
+    const stem = document.createElementNS(SVG_NS, "path");
 
-        image.setAttribute("y", topY);
-        image.setAttribute("width", width);
-        image.setAttribute("height", height);
+    stem.setAttribute(
+        "d",
+        `M ${centerX} ${stemTop}
+         Q ${centerX + 5} ${stemTop + 40}
+         ${centerX} ${stemBottom}`
+    );
 
-        image.setAttribute(
-            "preserveAspectRatio",
-            "xMidYMin meet"
-        );
+    stem.setAttribute("stroke", "#788563");
+    stem.setAttribute("stroke-width", "3");
+    stem.setAttribute("stroke-linecap", "round");
+    stem.setAttribute("fill", "none");
 
-        image.setAttribute(
-            "transform",
-            `rotate(${rotation} ${centerX} ${topY + height})`
-        );
+    group.appendChild(stem);
 
-        return image;
+    // LEAF
+    const leaf = document.createElementNS(SVG_NS, "path");
 
-    }
+    const leafY = stemTop + 35;
+
+    leaf.setAttribute(
+        "d",
+        `M ${centerX} ${leafY}
+         Q ${centerX - 25} ${leafY - 5}
+         ${centerX - 22} ${leafY - 25}
+         Q ${centerX - 3} ${leafY - 22}
+         ${centerX} ${leafY} Z`
+    );
+
+    leaf.setAttribute("fill", "#a5b58b");
+
+    group.appendChild(leaf);
+
+    // FLOWER HEAD
+    const image = document.createElementNS(SVG_NS, "image");
+
+    image.setAttribute("href", flowers[flowerIndex].image);
+    image.setAttribute("x", centerX - width / 2);
+    image.setAttribute("y", topY);
+    image.setAttribute("width", width);
+    image.setAttribute("height", flowerHeight);
+    image.setAttribute("preserveAspectRatio", "xMidYMid meet");
+
+    group.appendChild(image);
+
+    // ROTATE FLOWER AND STEM TOGETHER
+    group.setAttribute(
+        "transform",
+        `rotate(${rotation} ${centerX} ${stemBottom})`
+    );
+
+    return group;
+}
 
 
     // ==================================
