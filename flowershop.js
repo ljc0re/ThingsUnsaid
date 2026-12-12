@@ -95,7 +95,7 @@ const colors = [
     // ==================================
 
     let selectedFlowers = [];
-    let selectedColor = "#fff3f4";;
+    let selectedColor = "#fff3f4";
     let gardenScrollPosition = 0;
 
     const SVG_NS = "http://www.w3.org/2000/svg";
