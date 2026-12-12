@@ -315,6 +315,7 @@
     // ==================================
 
 
+
 function createFlowerImage(
     flowerIndex,
     centerX,
@@ -327,16 +328,19 @@ function createFlowerImage(
 
     const flowerHeight = width;
     const stemTop = topY + flowerHeight * 0.5;
-    const stemBottom = topY + height;
 
-    // GREEN STEM
+    // All stems gather inside the wrapping paper
+    const stemEndX = 160;
+    const stemEndY = 170;
+
+    // STEM
     const stem = document.createElementNS(SVG_NS, "path");
 
     stem.setAttribute(
         "d",
         `M ${centerX} ${stemTop}
-         Q ${centerX + 5} ${stemTop + 40}
-         ${centerX} ${stemBottom}`
+         Q ${centerX} ${stemTop + 45}
+         ${stemEndX} ${stemEndY}`
     );
 
     stem.setAttribute("stroke", "#788563");
@@ -345,24 +349,6 @@ function createFlowerImage(
     stem.setAttribute("fill", "none");
 
     group.appendChild(stem);
-
-    // LEAF
-    const leaf = document.createElementNS(SVG_NS, "path");
-
-    const leafY = stemTop + 35;
-
-    leaf.setAttribute(
-        "d",
-        `M ${centerX} ${leafY}
-         Q ${centerX - 25} ${leafY - 5}
-         ${centerX - 22} ${leafY - 25}
-         Q ${centerX - 3} ${leafY - 22}
-         ${centerX} ${leafY} Z`
-    );
-
-    leaf.setAttribute("fill", "#a5b58b");
-
-    group.appendChild(leaf);
 
     // FLOWER HEAD
     const image = document.createElementNS(SVG_NS, "image");
@@ -374,17 +360,15 @@ function createFlowerImage(
     image.setAttribute("height", flowerHeight);
     image.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
-    group.appendChild(image);
-
-    // ROTATE FLOWER AND STEM TOGETHER
-    group.setAttribute(
+    image.setAttribute(
         "transform",
-        `rotate(${rotation} ${centerX} ${stemBottom})`
+        `rotate(${rotation} ${centerX} ${stemTop})`
     );
+
+    group.appendChild(image);
 
     return group;
 }
-
 
     // ==================================
     // BOUQUET ARRANGEMENT
