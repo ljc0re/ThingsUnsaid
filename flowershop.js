@@ -403,7 +403,7 @@ function renderBouquet() {
             backFlowers.length > 3 ? 36 : 45;
 
         const x = 160 + offset * spacing;
-        const y = 8 + Math.abs(offset) * 9;
+        const y = 5 + Math.abs(offset) * 9;
 
         const width = 65;
         const height = 185;
@@ -433,7 +433,7 @@ function renderBouquet() {
             frontFlowers.length > 3 ? 32 : 40;
 
         const x = 160 + offset * spacing;
-        const y = 22 + Math.abs(offset) * 5;
+        const y = 25 + Math.abs(offset) * 5;
 
         const width = 65;
         const height = 150;
