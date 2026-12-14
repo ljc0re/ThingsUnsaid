@@ -587,3 +587,29 @@
         transition: none;
     }
 }
+.truck-landscape button.strawberry-house {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer;
+}
+
+.truck-landscape button.strawberry-house img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.truck-landscape button.strawberry-house:hover {
+    background: transparent !important;
+    transform: translateY(-5px);
+}
