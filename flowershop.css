@@ -714,3 +714,17 @@
         animation: none;
     }
 }
+/* TALLER BOUQUET PREVIEW */
+
+.florist-preview {
+    padding-top: 35px;
+    padding-bottom: 15px;
+    box-sizing: border-box;
+}
+
+#bouquetSVG {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
