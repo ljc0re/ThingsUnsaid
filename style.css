@@ -2061,7 +2061,7 @@ h2 {
 
 .garden-farewell h2 {
     font-family: 'Pacifico', cursive;
-    font-size: clamp(20px, 4vw, 26px);
+    font-size: clamp(16px, 3vw, 20px)
     font-weight: 400;
     color: #b97586;
     margin: 0 0 10px;
