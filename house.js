@@ -7,10 +7,12 @@
     ===================================== */
 
     const photos = [
-        "./gallery/photo-01.jpg",
-        "./gallery/photo-02.jpg",
-        "./gallery/photo-03.jpg"
-    ];
+    "./gallery/photo-01.jpg",
+    "./gallery/photo-02.jpg",
+    "./gallery/photo-03.jpg",
+    "./gallery/photo-04.jpg",
+    "./gallery/photo-05.jpg"
+];
 
     /* =====================================
        VOICE MEMOS
