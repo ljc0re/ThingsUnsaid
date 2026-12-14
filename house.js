@@ -18,16 +18,12 @@
 
     const voiceTracks = [
         {
-            title: "Hey, LJ!",
+            title: "happy happy happyy",
             src: "./voice/voice-01.mp3"
         },
         {
-            title: "Things I wanted to say",
+            title: "see uuu",
             src: "./voice/voice-02.mp3"
-        },
-        {
-            title: "Before you go",
-            src: "./voice/voice-03.mp3"
         }
     ];
 
