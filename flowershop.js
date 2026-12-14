@@ -401,7 +401,7 @@ function renderBouquet() {
         const spacing = 35;
 
         const x = 160 + offset * spacing;
-        const y = 5 + Math.pow(Math.abs(offset), 2) * 7;
+        const y = 5 + Math.pow(Math.abs(offset), 2) * 7 - 18;
 
         const width = 58;
         const height = 185;
