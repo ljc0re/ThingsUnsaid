@@ -532,10 +532,83 @@
 </div>
 </section>
 
+<!-- STRAWBERRY HOUSE -->
+<section id="houseScreen" hidden>
+    <div class="house-container">
+        <button type="button" id="backFromHouse" class="house-back">← Back to the garden</button>
+        <header class="house-header">
+            <div class="house-mini-label">STRAWBERRY VILLAGE · HOME NO. 01</div>
+            <h1>Home, Sweet Home</h1>
+            <p>Nothing on the agenda today.</p>
+        </header>
+        <div class="room-scene">
+            <img class="room-background" src="./room/room.webp" alt="Inside the strawberry house">
+            <button type="button" id="openCamera" class="room-object room-camera" aria-label="Open camera roll">
+                <img src="./room/camera.webp" alt="">
+                <span class="object-tooltip">Camera Roll</span>
+            </button>
+            <button type="button" id="openMP3" class="room-object room-mp3" aria-label="Open voice memos">
+                <img src="./room/mp3-player.webp" alt="">
+                <span class="object-tooltip">Voice Memos</span>
+            </button>
+        </div>
+        <p class="house-instruction">Feel free to look around!</p>
+        <footer class="house-footer">✿ ───── ♡ ───── ✿</footer>
+    </div>
+    <div id="cameraModal" class="house-modal" hidden>
+        <div class="house-modal-card" role="dialog" aria-modal="true" aria-labelledby="cameraTitle">
+            <button type="button" id="closeCamera" class="house-close" aria-label="Close gallery">×</button>
+            <div class="house-mini-label">FROM THE CAMERA ROLL</div>
+            <h2 id="cameraTitle">Film Memories</h2>
+            <div id="photoGallery" class="photo-gallery"></div>
+        </div>
+    </div>
+    <div id="photoViewer" class="house-modal photo-viewer" hidden>
+        <div class="photo-viewer-card" role="dialog" aria-modal="true" aria-label="Photo viewer">
+            <button type="button" id="closePhoto" class="house-close" aria-label="Close photo">×</button>
+            <img id="fullPhoto" alt="Gallery photo">
+            <div class="photo-navigation">
+                <button type="button" id="previousPhoto" aria-label="Previous photo">←</button>
+                <span id="photoCounter">1 / 3</span>
+                <button type="button" id="nextPhoto" aria-label="Next photo">→</button>
+            </div>
+        </div>
+    </div>
+    <div id="mp3Modal" class="house-modal" hidden>
+        <div class="mp3-modal-card" role="dialog" aria-modal="true" aria-labelledby="mp3Title">
+            <button type="button" id="closeMP3" class="house-close" aria-label="Close player">×</button>
+            <div class="house-mini-label">55 THINGS UNSAID</div>
+            <h2 id="mp3Title">Out Loud</h2>
+            <div class="mp3-device">
+                <img class="mp3-device-image" src="./room/mp3-player.webp" alt="">
+                <div class="mp3-display">
+                    <div class="mp3-display-label">VOICE MEMOS</div>
+                    <div id="voiceTrackNumber">01 / 03</div>
+                    <div id="voiceTrackTitle">Hey, LJ!</div>
+                    <div class="voice-artist">P'Kaopun</div>
+                    <input type="range" id="voiceProgress" min="0" max="100" value="0" aria-label="Playback progress">
+                    <div class="voice-time"><span id="voiceCurrentTime">0:00</span><span id="voiceDuration">0:00</span></div>
+                    <div id="voiceStatus">Ready to play</div>
+                </div>
+                <button type="button" id="voiceMenu" class="mp3-control mp3-menu">MENU</button>
+                <button type="button" id="previousVoice" class="mp3-control mp3-previous" aria-label="Previous recording">◀◀</button>
+                <button type="button" id="nextVoice" class="mp3-control mp3-next" aria-label="Next recording">▶▶</button>
+                <button type="button" id="playVoice" class="mp3-control mp3-play" aria-label="Play or pause">▶</button>
+            </div>
+            <div id="voicePlaylist" class="voice-playlist" hidden></div>
+            <audio id="houseVoice" preload="none"></audio>
+            <p class="house-instruction">Press play whenever you're ready.</p>
+        </div>
+    </div>
+</section>
+<!-- END STRAWBERRY HOUSE -->
+
 <!-- JAVASCRIPT -->
 
 <script src="./script.js?v=24"></script>
 <script src="./flowershop.js?v=18"></script>
+
+<script src="./house.js"></script>
 
 </body>
 </html>
