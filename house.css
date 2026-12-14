@@ -1,5 +1,6 @@
 /* =========================================
    STRAWBERRY HOUSE
+   FULL UPDATED VERSION
 ========================================= */
 
 #houseScreen,
@@ -12,121 +13,227 @@
     display: none !important;
 }
 
-/* HOUSE ENTRANCE */
+/* =========================================
+   HOUSE ENTRANCE
+========================================= */
 
-.house-entrance {
-    padding: 0;
-    margin: 0;
-    border: none;
-    background: transparent;
-    box-shadow: none;
-    cursor: pointer;
+.truck-landscape button.strawberry-house {
+    position: absolute !important;
+    appearance: none !important;
+    -webkit-appearance: none !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    z-index: 20 !important;
+
     transition: transform 0.3s ease;
 }
 
-.house-entrance img {
+.truck-landscape button.strawberry-house img {
     display: block;
     width: 100%;
     height: 100%;
+
     object-fit: contain;
     object-position: bottom;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    pointer-events: none;
 }
 
-.house-entrance:hover {
+.truck-landscape button.strawberry-house:hover {
     transform: translateY(-5px);
+    background: transparent !important;
 }
 
-/* HOUSE SCREEN */
+/* =========================================
+   HOUSE SCREEN
+========================================= */
 
 #houseScreen {
     min-height: 100vh;
     padding: 25px 15px;
+
     color: #796052;
     font-family: 'Nunito', sans-serif;
 
     background-color: #fff4df;
 
     background-image:
-        linear-gradient(90deg, #efb4be25 50%, transparent 50%),
-        linear-gradient(#efb4be25 50%, transparent 50%);
+        linear-gradient(
+            90deg,
+            #efb4be25 50%,
+            transparent 50%
+        ),
+        linear-gradient(
+            #efb4be25 50%,
+            transparent 50%
+        );
 
     background-size: 32px 32px;
 }
 
-.house-container {
+#houseScreen .house-container {
     max-width: 950px;
     margin: 0 auto;
     padding: 25px;
+
     background: #fffaf0;
     border: 2px dashed #b9a18a;
     border-radius: 22px;
+
+    box-shadow: 0 5px 0 #79605215;
 }
 
-.house-back {
+/* BACK BUTTON */
+
+#houseScreen .house-back {
+    display: inline-block;
+
     padding: 10px 0;
+    margin: 0;
+
     border: none;
     background: transparent;
+    box-shadow: none;
+
     color: #796052;
     font: inherit;
     font-size: 12px;
+
     cursor: pointer;
 }
 
-.house-header {
+#houseScreen .house-back:hover {
+    color: #b97586;
+}
+
+/* HEADER */
+
+#houseScreen .house-header {
     text-align: center;
     margin: 20px 0 25px;
 }
 
-.house-mini-label {
+#houseScreen .house-mini-label {
     font-size: 10px;
     letter-spacing: 1.8px;
     color: #a58b75;
     text-align: center;
 }
 
-.house-header h1 {
+#houseScreen .house-header h1 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(28px, 5vw, 42px);
     font-weight: 500;
     font-style: italic;
+
     color: #b97586;
     margin: 12px 0;
 }
 
-.house-header p {
-/* FIX ROOM OBJECT POSITIONS */
+#houseScreen .house-header p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =========================================
+   ROOM SCENE
+========================================= */
 
 #houseScreen .room-scene {
     position: relative !important;
-    width: 100% !important;
-    overflow: hidden !important;
+
+    width: 100%;
+    margin: 0 auto;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    border-radius: 12px;
+    border: 1px solid #e3d0b8;
 }
 
 #houseScreen .room-background {
-    display: block !important;
-    width: 100% !important;
-    height: auto !important;
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0;
+    padding: 0;
+
+    pointer-events: none;
+    user-select: none;
 }
+
+/* =========================================
+   CLICKABLE ROOM OBJECTS
+========================================= */
 
 #houseScreen .room-object {
     position: absolute !important;
+
     display: block !important;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    height: auto !important;
+
     padding: 0 !important;
     margin: 0 !important;
-    background: transparent !important;
+
     border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
     box-shadow: none !important;
+
+    pointer-events: auto !important;
     cursor: pointer !important;
-    z-index: 10 !important;
+
+    z-index: 10;
+
+    transition: transform 0.25s ease;
 }
 
 #houseScreen .room-object img {
     display: block !important;
+
     width: 100% !important;
     height: auto !important;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    pointer-events: none;
+    user-select: none;
+
+    filter: drop-shadow(
+        0 2px 2px #79605225
+    );
 }
 
-/* CAMERA */
+/* =========================================
+   CAMERA POSITION
+========================================= */
 
 #houseScreen .room-camera {
     left: 51.3% !important;
@@ -134,21 +241,678 @@
     width: 8.9% !important;
 }
 
-/* MP3 PLAYER */
+#houseScreen .room-camera:hover {
+    transform: translateY(-4px);
+}
+
+/* =========================================
+   MP3 PLAYER POSITION
+========================================= */
 
 #houseScreen .room-mp3 {
     left: 65.2% !important;
     top: 62.5% !important;
     width: 4.2% !important;
+
     transform: rotate(40deg);
+    transform-origin: center;
 }
+
+#houseScreen .room-mp3:hover {
+    transform: translateY(-4px) rotate(40deg);
+}
+
+/* =========================================
+   OBJECT TOOLTIPS
+========================================= */
 
 #houseScreen .object-tooltip {
     position: absolute;
+
+    bottom: calc(100% + 10px);
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    padding: 6px 10px;
+
+    background: #fffaf0;
+    color: #796052;
+
+    border: 1px dashed #b9a18a;
+    border-radius: 8px;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
+
+    transition: opacity 0.2s ease;
+
+    z-index: 30;
 }
 
-#houseScreen .room-object:hover .object-tooltip {
-    opacity: 1;
+#houseScreen .room-mp3 .object-tooltip {
+    transform:
+        translateX(-50%)
+        rotate(-40deg);
 }
+
+#houseScreen .room-object:hover .object-tooltip,
+#houseScreen .room-object:focus-visible .object-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* INSTRUCTION & FOOTER */
+
+#houseScreen .house-instruction {
+    text-align: center;
+
+    font-size: 12px;
+    color: #a58b75;
+
+    margin: 20px 0;
+}
+
+#houseScreen .house-footer {
+    text-align: center;
+
+    font-size: 12px;
+    color: #b97586;
+
+    padding: 10px;
+}
+
+/* =========================================
+   MODALS
+========================================= */
+
+#houseScreen .house-modal {
+    position: fixed;
+    inset: 0;
+
+    z-index: 10000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(75, 55, 48, 0.55);
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    overflow-y: auto;
+}
+
+#houseScreen .house-modal-card,
+#houseScreen .mp3-modal-card,
+#houseScreen .photo-viewer-card {
+    position: relative;
+
+    width: 100%;
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 30px 25px;
+
+    background: #fffaf0;
+
+    border: 2px dashed #b9a18a;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px #79605230;
+}
+
+#houseScreen .house-modal-card {
+    max-width: 700px;
+}
+
+/* CLOSE BUTTON */
+
+#houseScreen .house-close {
+    position: absolute;
+
+    top: 8px;
+    right: 12px;
+
+    z-index: 5;
+
+    width: 32px;
+    height: 32px;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    color: #796052;
+    font-size: 26px;
+
+    cursor: pointer;
+}
+
+#houseScreen .house-close:hover {
+    color: #b97586;
+}
+
+#houseScreen .house-modal h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 30px;
+
+    color: #b97586;
+
+    text-align: center;
+    margin: 12px 0 25px;
+}
+
+/* =========================================
+   PHOTO GALLERY
+========================================= */
+
+#houseScreen .photo-gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+#houseScreen .gallery-photo {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 7px 7px 18px;
+    margin: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #e3d0b8;
+    border-radius: 3px;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 8px #79605215;
+
+    transition: transform 0.2s ease;
+}
+
+#houseScreen .gallery-photo:hover {
+    transform: translateY(-4px);
+}
+
+#houseScreen .gallery-photo img {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+}
+
+#houseScreen .gallery-photo span {
+    display: block;
+
+    margin-top: 10px;
+
+    font-size: 10px;
+    color: #a58b75;
+}
+
+/* =========================================
+   FULL SIZE PHOTO VIEWER
+========================================= */
+
+#houseScreen .photo-viewer {
+    z-index: 10001;
+}
+
+#houseScreen .photo-viewer-card {
+    max-width: 750px;
+    padding-top: 45px;
+}
+
+#houseScreen #fullPhoto {
+    display: block;
+
+    width: 100%;
+    max-height: 65vh;
+
+    object-fit: contain;
+}
+
+#houseScreen .photo-navigation {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 15px;
+
+    font-size: 12px;
+}
+
+#houseScreen .photo-navigation button {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    padding: 0;
+
+    border: 1px solid #b9a18a;
+    border-radius: 50%;
+
+    background: #f8dce0;
+    color: #796052;
+
+    cursor: pointer;
+}
+
+#houseScreen .photo-navigation button:hover {
+    background: #efb4be;
+}
+
+/* =========================================
+   MP3 PLAYER MODAL
+========================================= */
+
+#houseScreen .mp3-modal-card {
+    max-width: 390px;
+    text-align: center;
+}
+
+#houseScreen .mp3-device {
+    position: relative;
+
+    width: 100%;
+    max-width: 280px;
+
+    margin: 0 auto;
+
+    container-type: inline-size;
+}
+
+#houseScreen .mp3-device-image {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    pointer-events: none;
+    user-select: none;
+}
+
+/* =========================================
+   MP3 PLAYER SCREEN
+========================================= */
+
+#houseScreen .mp3-display {
+    position: absolute;
+
+    top: 9%;
+    left: 14%;
+
+    width: 72%;
+    height: 42%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+
+    color: #527c78;
+
+    overflow: hidden;
+}
+
+#houseScreen .mp3-display-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+
+#houseScreen #voiceTrackNumber {
+    font-size: 10px;
+}
+
+#houseScreen #voiceTrackTitle {
+    width: 100%;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    overflow-wrap: anywhere;
+}
+
+#houseScreen .voice-artist {
+    font-size: 11px;
+}
+
+#houseScreen #voiceProgress {
+    display: block;
+
+    width: 90%;
+    height: 5px;
+
+    padding: 0;
+    margin: 10px auto 0;
+
+    accent-color: #85b8ac;
+
+    cursor: pointer;
+}
+
+#houseScreen .voice-time {
+    display: flex;
+    justify-content: space-between;
+
+    width: 90%;
+
+    font-size: 10px;
+}
+
+#houseScreen #voiceStatus {
+    font-size: 9px;
+    margin-top: 4px;
+}
+
+/* =========================================
+   MP3 CLICK WHEEL
+========================================= */
+
+#houseScreen .mp3-control {
+    position: absolute;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    min-width: 0;
+    min-height: 0;
+
+    border: none !important;
+    border-radius: 50%;
+
+    background: transparent !important;
+    box-shadow: none !important;
+
+    color: #527c78;
+
+    cursor: pointer;
+
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+
+    z-index: 5;
+
+    transition: background 0.2s ease;
+}
+
+#houseScreen .mp3-control:hover {
+    background: #ffffff50 !important;
+}
+
+/* MENU */
+
+#houseScreen .mp3-menu {
+    top: 62%;
+    left: 39%;
+
+    width: 22%;
+    height: 7%;
+
+    font-size: 10px;
+}
+
+/* PREVIOUS */
+
+#houseScreen .mp3-previous {
+    top: 72%;
+    left: 26%;
+
+    width: 13%;
+    height: 9%;
+
+    font-size: 12px;
+}
+
+/* NEXT */
+
+#houseScreen .mp3-next {
+    top: 72%;
+    right: 26%;
+
+    width: 13%;
+    height: 9%;
+
+    font-size: 12px;
+}
+
+/* PLAY / PAUSE */
+
+#houseScreen .mp3-play {
+    top: 70%;
+    left: 40%;
+
+    width: 20%;
+    height: 13%;
+
+    font-size: 20px;
+}
+
+/* =========================================
+   VOICE PLAYLIST
+========================================= */
+
+#houseScreen .voice-playlist {
+    margin-top: 20px;
+    padding: 10px;
+
+    background: #e8f4f1;
+
+    border: 1px dashed #a5c9c0;
+    border-radius: 10px;
+}
+
+#houseScreen .voice-list-item {
+    display: block;
+
+    width: 100%;
+
+    padding: 12px 10px;
+    margin: 0;
+
+    border: none;
+    border-bottom: 1px solid #d5e5e0;
+
+    background: transparent;
+    box-shadow: none;
+
+    color: #527c78;
+
+    font: inherit;
+    font-size: 12px;
+
+    text-align: left;
+
+    cursor: pointer;
+}
+
+#houseScreen .voice-list-item:last-child {
+    border-bottom: none;
+}
+
+#houseScreen .voice-list-item.active {
+    background: #d5e5e0;
+
+    border-radius: 5px;
+
+    font-weight: 800;
+}
+
+#houseScreen .voice-list-item:hover {
+    background: #d5e5e0;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+#houseScreen button:focus-visible,
+.truck-landscape button.strawberry-house:focus-visible {
+    outline: 2px dashed #b97586;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    #houseScreen {
+        padding: 12px 8px;
+    }
+
+    #houseScreen .house-container {
+        padding: 12px;
+        border-radius: 16px;
+    }
+
+    #houseScreen .house-header {
+        margin: 15px 0 20px;
+    }
+
+    #houseScreen .house-header h1 {
+        font-size: 28px;
+    }
+
+    #houseScreen .house-mini-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    #houseScreen .room-scene {
+        border-radius: 7px;
+    }
+
+    #houseScreen .room-object::after {
+        content: "";
+        position: absolute;
+        inset: -8px;
+    }
+
+    #houseScreen .object-tooltip {
+        font-size: 8px;
+        padding: 4px 6px;
+    }
+
+    #houseScreen .house-modal {
+        padding: 12px;
+    }
+
+    #houseScreen .house-modal-card,
+    #houseScreen .mp3-modal-card {
+        padding: 30px 15px 20px;
+    }
+
+    #houseScreen .house-modal h2 {
+        font-size: 25px;
+    }
+
+    #houseScreen .photo-gallery {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+    #houseScreen .gallery-photo {
+        padding: 5px 5px 12px;
+    }
+
+    #houseScreen .mp3-device {
+        max-width: 250px;
+    }
+
+    #houseScreen #voiceTrackTitle {
+        font-size: 15px;
+    }
+
+    #houseScreen .mp3-display {
+        gap: 4px;
+    }
+
+}
+
+/* SMALL MP3 SCREEN */
+
+@container (max-width: 220px) {
+
+    #houseScreen .mp3-display {
+        gap: 2px;
+    }
+
+    #houseScreen #voiceTrackTitle {
+        font-size: 12px;
+    }
+
+    #houseScreen .mp3-display-label,
+    #houseScreen #voiceTrackNumber,
+    #houseScreen .voice-artist,
+    #houseScreen .voice-time,
+    #houseScreen #voiceStatus {
+        font-size: 8px;
+    }
+
+    #houseScreen #voiceProgress {
+        margin-top: 4px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #houseScreen .room-object,
+    #houseScreen .gallery-photo,
+    #houseScreen .mp3-control,
+    .truck-landscape button.strawberry-house {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   END OF STRAWBERRY HOUSE CSS
+========================================= */
