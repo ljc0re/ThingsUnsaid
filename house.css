@@ -916,3 +916,13 @@
 /* =========================================
    END OF STRAWBERRY HOUSE CSS
 ========================================= */
+/* THAI CAMERA GALLERY TITLE */
+
+#houseScreen #cameraTitle {
+    font-family: 'Noto Sans Thai', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0;
+    color: #b97586;
+}
