@@ -2045,3 +2045,35 @@ h2 {
         height: 160px !important;
     }
 }
+/* FINAL GARDEN FAREWELL */
+
+.garden-farewell {
+    text-align: center;
+    padding: 30px 15px 15px;
+    color: #796052;
+}
+
+.farewell-decoration {
+    color: #b97586;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.garden-farewell h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(20px, 4vw, 26px);
+    font-weight: 400;
+    color: #b97586;
+    margin: 0 0 10px;
+}
+
+.garden-farewell p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 12px;
+    margin: 8px 0 18px;
+}
+
+.garden-farewell small {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
