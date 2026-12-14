@@ -2060,11 +2060,13 @@ h2 {
 }
 
 .garden-farewell h2 {
-    font-family: 'Pacifico', cursive;
-    font-size: clamp(18px, 3.5vw, 22px)
-    font-weight: 400;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 3vw, 24px);
+    font-style: italic;
+    font-weight: 500;
     color: #b97586;
     margin: 0 0 10px;
+    letter-spacing: 0.3px;
 }
 
 .garden-farewell p {
