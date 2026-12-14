@@ -2077,3 +2077,31 @@ h2 {
     font-size: 9px;
     letter-spacing: 2px;
 }
+/* Upper grass with diagonal stripes */
+.truck-landscape .grass {
+    background:
+        linear-gradient(
+            to bottom,
+            #d5e5eb 0%,
+            #d5e5eb 65%,
+            transparent 65%
+        ),
+        repeating-linear-gradient(
+            45deg,
+            #c6cba9 0px,
+            #c6cba9 20px,
+            #b6bd97 20px,
+            #b6bd97 40px
+        ) !important;
+}
+
+/* Lower grass with diagonal stripes */
+.truck-landscape .bottom-grass {
+    background: repeating-linear-gradient(
+        45deg,
+        #c6cba9 0px,
+        #c6cba9 20px,
+        #b6bd97 20px,
+        #b6bd97 40px
+    ) !important;
+}
