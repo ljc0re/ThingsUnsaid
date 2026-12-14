@@ -94,3 +94,61 @@
 }
 
 .house-header p {
+/* FIX ROOM OBJECT POSITIONS */
+
+#houseScreen .room-scene {
+    position: relative !important;
+    width: 100% !important;
+    overflow: hidden !important;
+}
+
+#houseScreen .room-background {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+}
+
+#houseScreen .room-object {
+    position: absolute !important;
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    cursor: pointer !important;
+    z-index: 10 !important;
+}
+
+#houseScreen .room-object img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+}
+
+/* CAMERA */
+
+#houseScreen .room-camera {
+    left: 51.3% !important;
+    top: 63% !important;
+    width: 8.9% !important;
+}
+
+/* MP3 PLAYER */
+
+#houseScreen .room-mp3 {
+    left: 65.2% !important;
+    top: 62.5% !important;
+    width: 4.2% !important;
+    transform: rotate(40deg);
+}
+
+#houseScreen .object-tooltip {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#houseScreen .room-object:hover .object-tooltip {
+    opacity: 1;
+}
